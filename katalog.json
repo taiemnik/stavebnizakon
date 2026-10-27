@@ -6,9 +6,9 @@
   "repo": "https://github.com/taiemnik/stavebnizakon",
   "autor": "Josef Procházka",
   "role": "tajemník Městského úřadu Kopřivnice",
-  "aktualizovano": "2026-10-22",
-  "uvod": "Velká novela stavebního zákona se dotkne každého, kdo vlastní pozemek, staví, rekonstruuje nebo bydlí vedle stavby, i každé obce. Tady jsou na jednom místě úřední texty (zákon, sněmovní a senátní tisky, pozměňovací návrhy, stenozáznamy rozprav, hlasování), pracovní konsolidované znění zákona a rozcestník dalších zdrojů – web ministerstva, stanoviska institucí a články. Úřední dokumenty jsou zkopírované, u ostatních je jen krátký popis a odkaz na originál. Celé repo si můžete dát svému AI asistentovi a ptát se ho.",
-  "upozorneni": "Iniciativa tajemníka Městského úřadu Kopřivnice pro kolegy z úřadů i pro veřejnost – není to oficiální stránka státu ani metodika ministerstva. Konsolidované znění je strojově sestavená pracovní pomůcka; závazné je jen znění vyhlášené ve Sbírce zákonů. Popisy zdrojů jsou stručné a neutrální – názor si udělejte z originálu. Za odpovědi vašeho AI asistenta nikdo neručí; u konkrétní stavby se obraťte na stavební úřad."
+  "aktualizovano": "2026-10-27",
+  "uvod": "Velká novela stavebního zákona se dotkne každého, kdo vlastní pozemek, staví, rekonstruuje nebo bydlí vedle stavby, i každé obce. Tady jsou na jednom místě úřední texty (zákon, sněmovní a senátní tisky, pozměňovací návrhy, stenozáznamy rozprav, hlasování), úplné znění zákona po novele od Ministerstva pro místní rozvoj s odůvodněním a rozcestník dalších zdrojů – web ministerstva, stanoviska institucí a články. Úřední dokumenty jsou zkopírované, u ostatních je jen krátký popis a odkaz na originál. Celé repo si můžete dát svému AI asistentovi a ptát se ho.",
+  "upozorneni": "Iniciativa tajemníka Městského úřadu Kopřivnice pro kolegy z úřadů i pro veřejnost – není to oficiální stránka státu ani metodika ministerstva. Úplné znění po novele je pracovní text MMR bez legislativní korektury; úředním textem je do vyhlášení ve Sbírce zákonů senátní tisk 272/0. Popisy zdrojů jsou stručné a neutrální – názor si udělejte z originálu. Za odpovědi vašeho AI asistenta nikdo neručí; u konkrétní stavby se obraťte na stavební úřad."
  },
  "stav": [
   {
@@ -251,8 +251,8 @@
    "nazev": "První vlna účinnosti",
    "text": "Část ustanovení podle Čl. LXXXV písm. a), mimo jiné všechna přechodná ustanovení (Čl. II).",
    "material": {
-    "popis": "účinnost a přechodná ustanovení",
-    "zdroj": "zneni-ucinnost"
+    "popis": "přechodná ustanovení",
+    "zdroj": "mmr-prechodna-ustanoveni"
    }
   },
   {
@@ -260,8 +260,8 @@
    "nazev": "Hlavní účinnost",
    "text": "Novela platí obecně; vzniká Úřad rozvoje území České republiky (Čl. II bod 1).",
    "material": {
-    "popis": "konsolidované znění",
-    "zdroj": "zneni-konsolidovane"
+    "popis": "úplné znění po novele",
+    "zdroj": "mmr-uplne-zneni"
    }
   },
   {
@@ -269,8 +269,8 @@
    "nazev": "Přechod na stát",
    "text": "Obecní a krajské stavební úřady zanikají 31. 12. 2027; jejich působnost i zaměstnanci přecházejí na úřady rozvoje území krajů (přechodná ustanovení, Čl. II body 9, 10 a 14). Ruší se zákon o JES.",
    "material": {
-    "popis": "účinnost a přechodná ustanovení",
-    "zdroj": "zneni-ucinnost"
+    "popis": "přechodná ustanovení",
+    "zdroj": "mmr-prechodna-ustanoveni"
    }
   }
  ],
@@ -278,7 +278,7 @@
   {
    "id": "zneni",
    "nazev": "Znění zákona",
-   "popis": "Konsolidované znění po novele, platné znění před novelou a účinnost jednotlivých částí."
+   "popis": "Úplné znění po novele s vyznačením změn, platná znění dalších dotčených zákonů, přechodná ustanovení a odůvodnění – pracovní texty Ministerstva pro místní rozvoj (kopie z nsz.gov.cz). K tomu dnešní znění z e-Sbírky a rejstřík změn. Úředním textem je do vyhlášení senátní tisk 272/0."
   },
   {
    "id": "snemovna",
@@ -318,83 +318,126 @@
  ],
  "zdroje": [
   {
-   "id": "zneni-konsolidovane",
+   "id": "mmr-uplne-zneni",
    "sekce": "zneni",
-   "typ": "konsolidované znění",
-   "nazev": "Stavební zákon a 55 souvisejících zákonů po novele — konsolidované znění",
-   "vydavatel": "pracovní pomůcka, sestavil Josef Procházka",
+   "typ": "úplné znění",
+   "nazev": "Stavební zákon po novele — úplné znění s vyznačením změn (MMR)",
+   "vydavatel": "Ministerstvo pro místní rozvoj, pracovní verze",
    "autor": null,
-   "datum": "2026-09-30",
-   "url": null,
+   "datum": "2026-08-10",
+   "url": "https://nsz.gov.cz/legislativa/uplne-zneni-zakona/",
    "dalsi_odkazy": [],
-   "medailonek": "Úplné znění zákona č. 283/2021 Sb. se strojově zapracovanými změnami ze senátního tisku 272/0, tedy ze znění, na kterém Sněmovna 9. 9. 2026 setrvala. Rušený text je přeškrtnutý, nový tučně; u každého ustanovení je číslo novelizačního bodu a barevně den účinnosti. Dalších 55 zákonů obsahuje jen ustanovení, kterých se novela dotýká. Není to úřední text – ověřte v originálu a po vyhlášení ve Sbírce zákonů.",
-   "temata": [],
+   "medailonek": "Zákon č. 283/2021 Sb. tak, jak bude znít po novele: dnešní text s vyznačenými změnami (nový text tučně, zrušený přeškrtnutý), včetně příloh – drobné a jednoduché stavby, náležitosti územních plánů. Ministerstvo pro místní rozvoj ho vydalo jako pracovní text bez legislativní a jazykové korektury; úředním textem je do vyhlášení ve Sbírce zákonů senátní tisk 272/0. Na webu MMR je i interaktivní verze, která umí ukázat dnešní znění, nové znění nebo obojí.",
+   "temata": [
+    "Věcná rozhodovací praxe"
+   ],
    "kopie": true,
    "soubory": [
     {
-     "cesta": "cistopis/283-2021.md",
+     "cesta": "zdroje/mmr/uplne-zneni-stavebniho-zakona.pdf",
+     "druh": "PDF",
+     "popis": "PDF",
+     "url": "https://taiemnik.github.io/stavebnizakon/zdroje/mmr/uplne-zneni-stavebniho-zakona.pdf"
+    },
+    {
+     "cesta": "zdroje/mmr/uplne-zneni-stavebniho-zakona.md",
      "druh": "text",
-     "popis": "stavební zákon (text)",
-     "url": "https://taiemnik.github.io/stavebnizakon/cistopis/283-2021.md"
+     "popis": "text",
+     "nazev": null,
+     "url": "https://taiemnik.github.io/stavebnizakon/zdroje/mmr/uplne-zneni-stavebniho-zakona.md"
     }
    ]
   },
   {
-   "id": "zneni-jen-zmeny",
+   "id": "mmr-zmenovy-zakon",
    "sekce": "zneni",
-   "typ": "konsolidované znění",
-   "nazev": "Stavební zákon — jen ustanovení změněná novelou",
-   "vydavatel": "pracovní pomůcka, sestavil Josef Procházka",
+   "typ": "úplné znění",
+   "nazev": "Změnový zákon — platná znění dalších dotčených zákonů s vyznačením změn (MMR)",
+   "vydavatel": "Ministerstvo pro místní rozvoj, pracovní verze",
    "autor": null,
-   "datum": "2026-09-30",
-   "url": null,
+   "datum": "2026-09-14",
+   "url": "https://nsz.gov.cz/legislativa/zmenovy-zakon/",
    "dalsi_odkazy": [],
-   "medailonek": "Výtah z konsolidovaného znění zákona č. 283/2021 Sb.: jen paragrafy, které novela mění, ruší nebo nově vkládá, se stejným vyznačením změn. Hodí se pro rychlé čtení toho, co je jinak, a pro AI asistenty s menším kontextem.",
-   "temata": [],
+   "medailonek": "Ustanovení 54 dalších zákonů, do kterých novela zasahuje – od zákona o zřízení ministerstev přes památkový zákon, zákon o ochraně přírody a krajiny, vodní zákon až po zákon o ochraně zemědělského půdního fondu – v dnešním znění s vyznačenými změnami. Pracovní text MMR „po projednání v Senátu a opětovném hlasování ve Sněmovně“ (září 2026), bez legislativní korektury.",
+   "temata": [
+    "Věcná rozhodovací praxe"
+   ],
    "kopie": true,
    "soubory": [
     {
-     "cesta": "cistopis/info/283-2021-jen-zmeny.md",
+     "cesta": "zdroje/mmr/zmenovy-zakon-platna-zneni.pdf",
+     "druh": "PDF",
+     "popis": "PDF",
+     "url": "https://taiemnik.github.io/stavebnizakon/zdroje/mmr/zmenovy-zakon-platna-zneni.pdf"
+    },
+    {
+     "cesta": "zdroje/mmr/zmenovy-zakon-platna-zneni.md",
      "druh": "text",
      "popis": "text",
-     "url": "https://taiemnik.github.io/stavebnizakon/cistopis/info/283-2021-jen-zmeny.md"
+     "nazev": null,
+     "url": "https://taiemnik.github.io/stavebnizakon/zdroje/mmr/zmenovy-zakon-platna-zneni.md"
     }
    ]
   },
   {
-   "id": "zneni-rejstrik",
+   "id": "mmr-prechodna-ustanoveni",
    "sekce": "zneni",
-   "typ": "konsolidované znění",
-   "nazev": "Stavební zákon — rejstřík změn",
-   "vydavatel": "pracovní pomůcka, sestavil Josef Procházka",
+   "typ": "přechodná ustanovení",
+   "nazev": "Přechodná ustanovení novely (MMR)",
+   "vydavatel": "Ministerstvo pro místní rozvoj, pracovní verze",
    "autor": null,
-   "datum": "2026-10-22",
-   "url": null,
+   "datum": "2026-09-14",
+   "url": "https://nsz.gov.cz/legislativa/prechodna-ustanoveni/",
    "dalsi_odkazy": [],
-   "medailonek": "Seznam paragrafů a příloh stavebního zákona, které novela mění, nově vkládá nebo ruší – po částech a hlavách, s nadpisem, druhem změny, účinností a počtem novelizačních bodů. Strojově sestavený z konsolidovaného znění; slouží k rychlé orientaci v tom, co je nového, a jako mapa pro AI asistenty. Nic nehodnotí.",
-   "temata": [],
-   "kopie": false,
-   "soubory": []
+   "medailonek": "Čl. II novely – přechodná ustanovení ke stavebnímu zákonu: vznik Úřadu rozvoje území k 1. 1. 2027, úřadů rozvoje území krajů a územních pracovišť k 1. 1. 2028, zánik obecních a krajských stavebních úřadů k 31. 12. 2027, přechod zaměstnanců a spisů a dokončení rozběhnutých řízení. Nejsou součástí textu stavebního zákona, ale samotné novely. Kdy nabývají účinnosti jednotlivé body novely (Čl. LXXXV), je v senátním tisku 272/0.",
+   "temata": [
+    "Věcná rozhodovací praxe",
+    "Personální",
+    "Územní plánování"
+   ],
+   "kopie": true,
+   "soubory": [
+    {
+     "cesta": "zdroje/mmr/prechodna-ustanoveni.pdf",
+     "druh": "PDF",
+     "popis": "PDF",
+     "url": "https://taiemnik.github.io/stavebnizakon/zdroje/mmr/prechodna-ustanoveni.pdf"
+    },
+    {
+     "cesta": "zdroje/mmr/prechodna-ustanoveni.md",
+     "druh": "text",
+     "popis": "text",
+     "nazev": null,
+     "url": "https://taiemnik.github.io/stavebnizakon/zdroje/mmr/prechodna-ustanoveni.md"
+    }
+   ]
   },
   {
-   "id": "zneni-ucinnost",
+   "id": "mmr-oduvodneni-kpn",
    "sekce": "zneni",
-   "typ": "konsolidované znění",
-   "nazev": "Účinnost a přechodná ustanovení novely",
-   "vydavatel": "pracovní pomůcka, sestavil Josef Procházka",
+   "typ": "důvodová zpráva",
+   "nazev": "Odůvodnění komplexního pozměňovacího návrhu (MMR)",
+   "vydavatel": "Ministerstvo pro místní rozvoj, pracovní verze",
    "autor": null,
-   "datum": "2026-09-30",
-   "url": null,
+   "datum": "2026-09-14",
+   "url": "https://nsz.gov.cz/legislativa/duvodova-zprava/",
    "dalsi_odkazy": [],
-   "medailonek": "Čl. LXXXV (účinnost) a přechodná ustanovení ze senátního tisku 272/0. Nejsou součástí textu stavebního zákona, ale určují, co se kdy použije: obecně 1. 1. 2027, část ustanovení prvním dnem měsíce po vyhlášení a část až 1. 1. 2028, a jak se dokončí rozběhnutá řízení.",
+   "medailonek": "Odůvodnění komplexního pozměňovacího návrhu ve znění schválených legislativně technických úprav (sněmovní tisk 67/11), tedy vysvětlení textu, který byl nakonec schválen: obecná část (stav, principy reformy, dopady), odůvodnění přechodných ustanovení a zvláštní část po jednotlivých ustanoveních („K § 43 odst. 2“). Pro výklad je vhodnější než důvodová zpráva k původnímu návrhu v tisku 67/0, který komplexní pozměňovací návrh z velké části nahradil.",
    "temata": [],
    "kopie": true,
    "soubory": [
     {
-     "cesta": "cistopis/_ucinnost.md",
+     "cesta": "zdroje/mmr/oduvodneni-kpn.pdf",
+     "druh": "PDF",
+     "popis": "PDF",
+     "url": "https://taiemnik.github.io/stavebnizakon/zdroje/mmr/oduvodneni-kpn.pdf"
+    },
+    {
+     "cesta": "zdroje/mmr/oduvodneni-kpn.md",
      "druh": "text",
      "popis": "text",
-     "url": "https://taiemnik.github.io/stavebnizakon/cistopis/_ucinnost.md"
+     "nazev": null,
+     "url": "https://taiemnik.github.io/stavebnizakon/zdroje/mmr/oduvodneni-kpn.md"
     }
    ]
   },
@@ -408,51 +451,32 @@
    "datum": "2026-06-11",
    "url": "https://e-sbirka.gov.cz/sb/2021/283",
    "dalsi_odkazy": [],
-   "medailonek": "Znění zákona č. 283/2021 Sb., jak platí dnes, převzaté z e-Sbírky ke dni 11. 6. 2026. Je to základ, na který se novela aplikovala; hodí se k porovnání „dnes vs. po novele“. Aktuální úřední znění je vždy na e-Sbírce.",
+   "medailonek": "Znění zákona č. 283/2021 Sb., jak platí dnes, převzaté z e-Sbírky ke dni 11. 6. 2026. Hodí se k otázce „co platí dnes“ bez rušivého značení změn. Aktuální úřední znění je vždy na e-Sbírce.",
    "temata": [],
    "kopie": true,
    "soubory": [
     {
-     "cesta": "cistopis/info/283-2021-pred-novelou-2026-06-11.md",
+     "cesta": "zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md",
      "druh": "text",
      "popis": "text",
-     "url": "https://taiemnik.github.io/stavebnizakon/cistopis/info/283-2021-pred-novelou-2026-06-11.md"
+     "url": "https://taiemnik.github.io/stavebnizakon/zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md"
     }
    ]
   },
   {
-   "id": "zneni-metodika",
+   "id": "zneni-rejstrik",
    "sekce": "zneni",
-   "typ": "metodika",
-   "nazev": "Jak konsolidované znění vzniklo a co neumí",
-   "vydavatel": "Josef Procházka",
+   "typ": "rejstřík",
+   "nazev": "Stavební zákon — rejstřík změn",
+   "vydavatel": "pomůcka, sestavil Josef Procházka",
    "autor": null,
-   "datum": "2026-10-21",
+   "datum": "2026-10-27",
    "url": null,
    "dalsi_odkazy": [],
-   "medailonek": "Popis postupu (e-Sbírka + strojové zapracování 1 624 novelizačních bodů ze senátního tisku 272/0), výsledky kontroly proti pracovnímu znění MMR a seznam bodů, které se zapracovat nepodařilo – hlavně zásahy do tabulek. Číst před tím, než se na znění spolehnete.",
+   "medailonek": "Seznam paragrafů a příloh stavebního zákona, které novela mění, nově vkládá nebo ruší – po částech a hlavách, s nadpisem, druhem změny a účinností. Strojově sestavený z úplného znění MMR, účinnost podle Čl. LXXXV senátního tisku 272/0. Slouží k rychlé orientaci v tom, co je nového, a jako mapa pro AI asistenty. Nic nehodnotí.",
    "temata": [],
-   "kopie": true,
-   "soubory": [
-    {
-     "cesta": "cistopis/info/JAK-VZNIKLO.md",
-     "druh": "text",
-     "popis": "jak znění vzniklo",
-     "url": "https://taiemnik.github.io/stavebnizakon/cistopis/info/JAK-VZNIKLO.md"
-    },
-    {
-     "cesta": "cistopis/info/VALIDACE-stavebni-zakon.md",
-     "druh": "text",
-     "popis": "text",
-     "url": "https://taiemnik.github.io/stavebnizakon/cistopis/info/VALIDACE-stavebni-zakon.md"
-    },
-    {
-     "cesta": "cistopis/info/VALIDACE-ostatni-zakony.md",
-     "druh": "text",
-     "popis": "text",
-     "url": "https://taiemnik.github.io/stavebnizakon/cistopis/info/VALIDACE-ostatni-zakony.md"
-    }
-   ]
+   "kopie": false,
+   "soubory": []
   },
   {
    "id": "psp-historie",
@@ -3038,7 +3062,7 @@
    "datum": "2026-07-23",
    "url": "https://www.senat.cz/xqw/webdav/pssenat/original/120818/101499",
    "dalsi_odkazy": [],
-   "medailonek": "Znění zákona, jak ho Sněmovna schválila a 23. 7. 2026 postoupila Senátu (259 stran). Je zapsané jako novelizační pokyny („v § … se slova … nahrazují …“), ne jako úplné znění; souvislý text najdete v konsolidovaném znění výše. Do vyhlášení ve Sbírce je to referenční úřední text novely.",
+   "medailonek": "Znění zákona, jak ho Sněmovna schválila a 23. 7. 2026 postoupila Senátu (259 stran). Je zapsané jako novelizační pokyny („v § … se slova … nahrazují …“), ne jako úplné znění; souvislý text je v úplném znění od MMR výše. Do vyhlášení ve Sbírce je to referenční úřední text novely; obsahuje i Čl. LXXXV (kdy nabývají účinnosti jednotlivé body).",
    "temata": [],
    "kopie": true,
    "soubory": [
@@ -3354,7 +3378,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/",
+   "url": "https://nsz.gov.cz/",
    "dalsi_odkazy": [],
    "medailonek": "Informační web Ministerstva pro místní rozvoj k velké novele stavebního zákona. Je určen veřejnosti, stavebníkům, samosprávám i úředníkům. Najdete na něm přehled hlavních změn, legislativní texty, otázky a odpovědi, aktuality a samostatnou sekci pro úředníky s metodikami, newslettery a materiály ze školení. Původní sekce Stavební zákon 2026 na mmr.gov.cz sem trvale přesměrovává.",
    "temata": [],
@@ -3369,7 +3393,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/hlavni-zmeny/",
+   "url": "https://nsz.gov.cz/hlavni-zmeny/",
    "dalsi_odkazy": [],
    "medailonek": "Část webu MMR určená veřejnosti, která popisuje dopady novely zvlášť pro občany, stavebníky a samosprávy. Podstránka pro občany shrnuje například vyšší limity pro drobné stavby a opěrné zdi, delší přípojky v režimu drobných staveb, jednodušší dělení pozemků a osvobození od poplatku, když úřad nedodrží zákonnou lhůtu.",
    "temata": [
@@ -3387,7 +3411,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/hlavni-zmeny/snadne-cteni/",
+   "url": "https://nsz.gov.cz/hlavni-zmeny/snadne-cteni/",
    "dalsi_odkazy": [],
    "medailonek": "Stránka MMR, která obsah webu shrnuje krátkými větami podle pravidel Snadného čtení (Easy to read). Vysvětluje, o čem novela je, co se mění pro stavebníky, pro koho je důležitá, kdo ji zavádí a co se stane v letech 2026 až 2029. Hodí se pro lidi, kterým by úřední text nic neřekl.",
    "temata": [],
@@ -3402,48 +3426,12 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/transformace-stavebni-spravy/nejcastejsi-dotazy/",
+   "url": "https://nsz.gov.cz/transformace-stavebni-spravy/nejcastejsi-dotazy/",
    "dalsi_odkazy": [],
    "medailonek": "Rozsáhlý přehled otázek a odpovědí MMR k novele, členěný podle cílových skupin: občan, stavebník, úředník, obec a kraj a systémové otázky implementace. Pokrývá mimo jiné drobné stavby, práva sousedů, černé stavby, lhůty a fikce, kolaudaci, archeologický výzkum, přechod zaměstnanců na stát, spisovou službu a data územně analytických podkladů.",
    "temata": [
     "Personální",
     "Spisová služba"
-   ],
-   "kopie": false,
-   "soubory": []
-  },
-  {
-   "id": "mmr-uplne-zneni",
-   "sekce": "mmr",
-   "typ": "dokument",
-   "nazev": "Úplné znění stavebního zákona (pracovní verze MMR)",
-   "vydavatel": "Ministerstvo pro místní rozvoj",
-   "autor": null,
-   "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/legislativa/uplne-zneni-zakona/",
-   "dalsi_odkazy": [],
-   "medailonek": "Pracovní úplné znění zákona č. 283/2021 Sb. ve znění novely, které MMR zveřejňuje jako interaktivní stránku; lze zobrazit nové znění, dosavadní znění nebo obojí s vyznačenými změnami. Ministerstvo text označuje za neoficiální pracovní verzi bez legislativní a jazykové korektury; závazné je znění vyhlášené ve Sbírce zákonů.",
-   "temata": [
-    "Věcná rozhodovací praxe"
-   ],
-   "kopie": false,
-   "soubory": []
-  },
-  {
-   "id": "mmr-prechodna-ustanoveni",
-   "sekce": "mmr",
-   "typ": "dokument",
-   "nazev": "Přechodná ustanovení k novele stavebního zákona",
-   "vydavatel": "Ministerstvo pro místní rozvoj",
-   "autor": null,
-   "datum": "2026-09-14",
-   "url": "https://novystavebnizakon.gov.cz/legislativa/prechodna-ustanoveni/",
-   "dalsi_odkazy": [],
-   "medailonek": "Výtah přechodných ustanovení novely, který MMR zveřejnilo jako pracovní text (webová stránka a PDF ze 14. 9. 2026). Podle MMR upravují zejména vznik Úřadu rozvoje území k 1. 1. 2027, jeho krajských pracovišť k 1. 1. 2028 a zánik krajských a obecních stavebních úřadů k 31. 12. 2027, přechod zaměstnanců a spisů, dokončení rozpracovaných řízení a platnost prováděcích předpisů.",
-   "temata": [
-    "Věcná rozhodovací praxe",
-    "Personální",
-    "Územní plánování"
    ],
    "kopie": false,
    "soubory": []
@@ -3456,7 +3444,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/implementace/aktualni-harmonogram/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/implementace/aktualni-harmonogram/",
    "dalsi_odkazy": [],
    "medailonek": "Přehled hlavních milníků zavádění nové stavební správy podle MMR: příprava v roce 2026, vznik Úřadu rozvoje území k 1. 1. 2027, nová struktura s krajskou úrovní a sítí zhruba 205 územních pracovišť od 1. 1. 2028, stabilizace v letech 2028 až 2029 a přechod na novou verzi digitalizace stavebního řízení (DSŘ 2.0) v letech 2030 až 2031.",
    "temata": [
@@ -3473,7 +3461,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/legislativa/pravni-otazky-a-odpovedi/",
+   "url": "https://nsz.gov.cz/legislativa/pravni-otazky-a-odpovedi/",
    "dalsi_odkazy": [],
    "medailonek": "Rubrika MMR, v níž ministerstvo na samostatných stránkách rozebírá konkrétní tvrzení o novele z parlamentní a veřejné debaty a označuje je jako nepřesná nebo nesprávná. Okruhy: povolování, odvolání a soudní ochrana, územní plánování, černé stavby, projektová dokumentace, Úřad rozvoje území, plánovací smlouvy a ochrana veřejných zájmů.",
    "temata": [
@@ -3491,7 +3479,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-08-28",
-   "url": "https://novystavebnizakon.gov.cz/novinky/tiskove-zpravy-a-aktuality/upresneni-vybranych-vyroku-ze-senatni-rozpravy-k-novele-stavebniho-zakona-1-cast/",
+   "url": "https://nsz.gov.cz/novinky/tiskove-zpravy-a-aktuality/upresneni-vybranych-vyroku-ze-senatni-rozpravy-k-novele-stavebniho-zakona-1-cast/",
    "dalsi_odkazy": [],
    "medailonek": "Série šesti aktualit MMR z 28. 8. až 30. 9. 2026, v nichž ministerstvo reaguje na vybraná tvrzení ze senátní rozpravy a vykládá je podle navrženého znění. Díly se týkají například povolování velkých bytových staveb, lhůt a fikce povolení, odvolání, odchylek od územního plánu, černých staveb, soudního přezkumu nebo turistických cest v lesích. Jde o výklad ministerstva, ne o závazný text. Odkaz vede na 1. část, další jsou v rubrice aktualit.",
    "temata": [],
@@ -3506,7 +3494,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/transformace-stavebni-spravy/hodnoceni-expertu/",
+   "url": "https://nsz.gov.cz/transformace-stavebni-spravy/hodnoceni-expertu/",
    "dalsi_odkazy": [],
    "medailonek": "Výběr vyjádření k novele, který sestavilo MMR: krátká shrnutí výroků zástupců developerů, bank, poradenských firem, Hospodářské komory, České komory architektů, Svazu měst a obcí, Svazu energetiky a dalších, většinou ze Summitu dostupného bydlení 2026, u každého se zdrojem. Jde o výběr ministerstva, ne o přehled všech názorů; celá stanoviska komor, svazů a ombudsmana jsou v sekci Stanoviska institucí.",
    "temata": [],
@@ -3608,38 +3596,6 @@
    "soubory": []
   },
   {
-   "id": "mmr-zmenovy-zakon",
-   "sekce": "mmr",
-   "typ": "dokument",
-   "nazev": "Změnový zákon (pracovní verze MMR)",
-   "vydavatel": "Ministerstvo pro místní rozvoj",
-   "autor": null,
-   "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/legislativa/zmenovy-zakon/",
-   "dalsi_odkazy": [],
-   "medailonek": "Interaktivní pracovní text MMR se změnovou částí novely, tedy s platnými zněními dalších zákonů, do nichž novela zasahuje, s vyznačenými změnami. Podle stránky jde o 54 dotčených zákonů; ke stažení je i zdrojový dokument DOCX. Stránka upozorňuje, že jde o pracovní a nezávazný text.",
-   "temata": [
-    "Věcná rozhodovací praxe"
-   ],
-   "kopie": false,
-   "soubory": []
-  },
-  {
-   "id": "mmr-duvodova-zprava",
-   "sekce": "mmr",
-   "typ": "dokument",
-   "nazev": "Důvodová zpráva k pozměňovacímu návrhu (pracovní verze MMR)",
-   "vydavatel": "Ministerstvo pro místní rozvoj",
-   "autor": null,
-   "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/legislativa/duvodova-zprava/",
-   "dalsi_odkazy": [],
-   "medailonek": "Pracovní text odůvodnění komplexního pozměňovacího návrhu k novele, který MMR zveřejňuje jako prohledávatelnou stránku. Obsahuje obecnou část s hodnocením stavu, principy reformy a dopady, odůvodnění přechodných ustanovení a zvláštní část po jednotlivých ustanoveních. Ministerstvo text označuje za nezávazný a bez legislativní korektury.",
-   "temata": [],
-   "kopie": false,
-   "soubory": []
-  },
-  {
    "id": "mmr-dokumenty-ke-stazeni",
    "sekce": "mmr",
    "typ": "dokument",
@@ -3647,9 +3603,9 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/novinky/dokumenty-ke-stazeni/",
+   "url": "https://nsz.gov.cz/novinky/dokumenty-ke-stazeni",
    "dalsi_odkazy": [],
-   "medailonek": "Seznam souborů ke stažení na webu MMR k novele. Obsahuje PDF s úplným zněním stavebního zákona s vyznačením změn, se změnovým zákonem (platná znění dotčených zákonů), s odůvodněním pozměňovacího návrhu a s přechodnými ustanoveními. Dále tu je prezentace MMR o státní stavební správě pro obce a kraje (duben 2026) a usnesení vlády se statutem vládní zmocněnkyně (leden 2026). Soubory nesou data od 26. 1. do 14. 9. 2026.",
+   "medailonek": "Seznam souborů ke stažení na webu MMR k novele (9 PDF). Úplné znění stavebního zákona, změnový zákon, přechodná ustanovení a odůvodnění pozměňovacího návrhu jsou na tomto webu zkopírované v sekci Znění zákona. Dále tu jsou prezentace ze školení k územnímu plánování a stavebnímu řádu (říjen 2026), prezentace o státní stavební správě pro obce a kraje (duben 2026) a usnesení vlády se statutem vládní zmocněnkyně (leden 2026).",
    "temata": [],
    "kopie": false,
    "soubory": []
@@ -3662,7 +3618,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/poradna/faq-pro-uredniky/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/poradna/faq-pro-uredniky/",
    "dalsi_odkazy": [],
    "medailonek": "Výběr dotazů z praxe úřadů s odpověďmi MMR, určený zaměstnancům stavebních úřadů a dotčených orgánů. Je rozdělen do okruhů personální otázky, spisová rozluka a IT systémy, hmotné a procesní právo, financování a obecné.",
    "temata": [
@@ -3680,9 +3636,9 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/implementace/kontakty-podle-tematu/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/implementace/kontakty-podle-tematu/",
    "dalsi_odkazy": [
-    "https://novystavebnizakon.gov.cz/kontakt/"
+    "https://nsz.gov.cz/kontakt/"
    ],
    "medailonek": "Rozcestník MMR, kam s dotazem. Implementace státní stavební správy (vznik úřadu, přechod zaměstnanců, prostory a vybavení pracovišť), stavební řád a územní plánování mají na ministerstvu vlastní společné e-mailové schránky. Personální, majetkové a organizační otázky konkrétního úřadu řeší územní koordinátoři MMR, každý kraj má svého; jejich kontakty a mapa jsou na stránce Kontakt.",
    "temata": [
@@ -3699,7 +3655,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/implementace/newsletter/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/implementace/newsletter/",
    "dalsi_odkazy": [],
    "medailonek": "Archiv newsletteru MMR pro tajemníky úřadů a vedoucí stavebních úřadů. K 21. 10. 2026 obsahuje sedm čísel vydaných mezi 18. 6. a 8. 10. 2026. Témata zahrnují harmonogram přechodu, přechod zaměstnanců, školení, dotazníky k prostorám, integraci agend a spisovou rozluku.",
    "temata": [
@@ -3717,7 +3673,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-06-18",
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/implementace/newsletter/cislo-1-prehledne-informace-a-milniky/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/implementace/newsletter/cislo-1-prehledne-informace-a-milniky/",
    "dalsi_odkazy": [],
    "medailonek": "První číslo newsletteru MMR pro úředníky. Shrnuje milníky (Úřad rozvoje území od 1. 1. 2027, krajské úřady rozvoje území a územní pracoviště od 1. 1. 2028) a tři modelové situace přechodu zaměstnanců: převažuje stavební agenda, nepřevažuje, nebo je práce rozdělená zhruba napůl. Uvádí, že při přechodu je garantována výše dosavadního platu.",
    "temata": [
@@ -3734,7 +3690,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-08-04",
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/implementace/newsletter/cislo-4-dotaznik-prostory-a-setkavani-v-uzemich/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/implementace/newsletter/cislo-4-dotaznik-prostory-a-setkavani-v-uzemich/",
    "dalsi_odkazy": [],
    "medailonek": "Čtvrté číslo newsletteru MMR. Žádá tajemníky o vyplnění dotazníku do 13. 8. 2026 jako podkladu pro plánování lidí a prostor a popisuje tři varianty zajištění prostor územních pracovišť (stávající, rozšířené, externí). K ICT uvádí oddělenou konektivitu od úřadu samosprávy, žádné servery na pracovištích, stavební úpravy jen výjimečně a další práci ve stávajících agendových systémech.",
    "temata": [
@@ -3753,7 +3709,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-09-22",
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/implementace/newsletter/cislo-6-podpis-prezidenta-skoleni-a-metodika/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/implementace/newsletter/cislo-6-podpis-prezidenta-skoleni-a-metodika/",
    "dalsi_odkazy": [],
    "medailonek": "Šesté číslo newsletteru MMR pro tajemníky a vedoucí stavebních úřadů. Informuje o podpisu novely prezidentem 17. 9. 2026 a o regionálních školeních v říjnu, žádá úřady o tabulky k integraci agend dotčených orgánů a ohlašuje metodiku spisové rozluky.",
    "temata": [
@@ -3772,7 +3728,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-10-08",
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/implementace/newsletter/cislo-7-metodika-spisove-rozluky-setkani-s-tajemniky-a-podzimni-skoleni/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/implementace/newsletter/cislo-7-metodika-spisove-rozluky-setkani-s-tajemniky-a-podzimni-skoleni/",
    "dalsi_odkazy": [],
    "medailonek": "Sedmé číslo newsletteru MMR. Představuje metodiku spisové rozluky (předání agendy a dokumentů obecních a krajských stavebních úřadů Úřadu rozvoje území k 1. 1. 2028), ohlašuje pravidelná online setkání s tajemníky, pilotní dotazníkové šetření a další regionální školení.",
    "temata": [
@@ -3790,7 +3746,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-10-05",
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/metodiky-a-materialy/spisova-rozluka/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/metodiky-a-materialy/spisova-rozluka/",
    "dalsi_odkazy": [],
    "medailonek": "Stránka MMR pro obce a kraje k předání agend a spisů stavebních úřadů Úřadu rozvoje území k 1. 1. 2028. Shrnuje odpovědnost obce, klíčové termíny, kroky rozluky a časté chyby; ke stažení nabízí metodiku, průvodce, vzory a formuláře P1 až P14 a prezentaci z online setkání s tajemníky z 15. 10. 2026. Metodiku stránka označuje za návrh, termíny i vzory se mohou ještě změnit.",
    "temata": [
@@ -3808,7 +3764,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-10-05",
-   "url": "https://novystavebnizakon.gov.cz/media/s4pfebla/metodika_spisove_rozluky.pdf",
+   "url": "https://nsz.gov.cz/media/s4pfebla/metodika_spisove_rozluky.pdf",
    "dalsi_odkazy": [],
    "medailonek": "Metodický dokument MMR k provedení spisové rozluky, když agenda stavebních úřadů obcí a krajů přechází na Úřad rozvoje území. Je určen obcím a krajům, které předávají nevyřízené i vyřízené dokumenty, evidence a další podklady. Navazují na něj vzory P1 až P14 zveřejněné na stránce Spisová rozluka.",
    "temata": [
@@ -3828,7 +3784,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/media/vvede2sk/mmr_a4_brozura_v4.pdf",
+   "url": "https://nsz.gov.cz/media/vvede2sk/mmr_a4_brozura_v4.pdf",
    "dalsi_odkazy": [],
    "medailonek": "Dvanáctistránkový průvodce k metodice spisové rozluky (říjen 2026), který MMR doporučuje přečíst jako první. Vysvětluje tři směry předání spisů, deset zásad, odpovědnost obce a role, které musí obsadit, devět fází F0–F8 se třemi podmínkami postupu, práci se vzory P1–P5 a rámcový harmonogram vlny 2028: plán rozluky archivu ve 2. čtvrtletí 2027, zkušební datový balíček ve 3.–4. čtvrtletí 2027, živé spisy k 1. 1. 2028. Končí častými otázkami a kontrolními otázkami pro tajemníka.",
    "temata": [
@@ -3847,9 +3803,9 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/media/ydgl2gg1/přílohy_2_0.zip",
+   "url": "https://nsz.gov.cz/media/ydgl2gg1/přílohy_2_0.zip",
    "dalsi_odkazy": [
-    "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/metodiky-a-materialy/spisova-rozluka/"
+    "https://nsz.gov.cz/sekce-pro-uredniky/metodiky-a-materialy/spisova-rozluka/"
    ],
    "medailonek": "Všechny vzory k metodice v jednom ZIP (Word a Excel; jednotlivě jsou ke stažení na stránce Spisová rozluka). Plán provádění rozluky (P1), předávací seznamy nevyřízených a vyřízených dokumentů (P2, P3), seznam zápůjček a ztrát (P4), katalog evidencí a identifikační analýza (P5), dokumenty nad rámec rozluky (P6), protokol o předání úředních razítek (P7), harmonogram svozu a přepravní list (P8a, P8b), protokoly, soupis vad a průvodní dokumentace dávky (P9a–P9f), kontrolní checklisty (P10), minimální datový rozsah exportu (P11), převodník spisových znaků (P12), riziková matice (P13) a seznam dotčených orgánů (P14). Podle průvodce jsou vzory P1–P5 závazné a jejich číselníky uzavřené.",
    "temata": [
@@ -3869,7 +3825,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-10-15",
-   "url": "https://novystavebnizakon.gov.cz/media/xwvlipis/prvotní-informace-metodika-spisové-rozluky-prezentace.pptx",
+   "url": "https://nsz.gov.cz/media/xwvlipis/prvotní-informace-metodika-spisové-rozluky-prezentace.pptx",
    "dalsi_odkazy": [],
    "medailonek": "Osm snímků Tomáše Bezoušky z MMR z půlhodinového online setkání s tajemníky (PowerPoint). Shrnují § 68a archivního zákona, deset zásad rozluky, rozdělení spisového materiálu podle stavu vyřízení a skartačních lhůt, co připravit v evidenčních pomůckách, fáze rozluky s podmínkami postupu a postup přípravy obce od inventury spisové služby po realizaci.",
    "temata": [
@@ -3887,7 +3843,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/metodiky-a-materialy/integrace-agend/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/metodiky-a-materialy/integrace-agend/",
    "dalsi_odkazy": [],
    "medailonek": "Stránka MMR o začlenění agend dotčených orgánů státní správy do nové stavební správy. Popisuje, jak se posuzuje převažující činnost zaměstnance a jak se zaměstnanci řadí do skupin; pro obce s rozšířenou působností a krajské úřady nabízí prezentace a pracovní tabulku k identifikaci zaměstnanců pro přechod na Úřad rozvoje území.",
    "temata": [
@@ -3905,9 +3861,9 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/media/2mmjrvjt/prezentace_1_co_se_mění_doss.pdf",
+   "url": "https://nsz.gov.cz/media/2mmjrvjt/prezentace_1_co_se_mění_doss.pdf",
    "dalsi_odkazy": [
-    "https://novystavebnizakon.gov.cz/media/wxkhp14i/prezentace_1_co_se_mění_doss_ku.pdf"
+    "https://nsz.gov.cz/media/wxkhp14i/prezentace_1_co_se_mění_doss_ku.pdf"
    ],
    "medailonek": "Devět snímků MMR pro tajemníky obcí s rozšířenou působností (zvlášť je verze pro krajské úřady). Popisuje novou soustavu (Úřad rozvoje území, 14 krajských úřadů rozvoje území, 205 územních pracovišť) a řadí agendy dotčených orgánů do čtyř režimů: A plná integrace do stavebního úřadu, B integrace s odborným vyjádřením, C zrušené procesní formy (například koordinované závazné stanovisko a JES) a D zachovaný samostatný režim (například kulturní památky nebo zvláště chráněná území kategorie I). Končí postupem, jak odhadnout počet lidí budoucího územního pracoviště a prověřit prostory.",
    "temata": [
@@ -3926,11 +3882,11 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/media/wredu0em/prezentace_2_identifikace_zamestnanců.pdf",
+   "url": "https://nsz.gov.cz/media/wredu0em/prezentace_2_identifikace_zamestnanců.pdf",
    "dalsi_odkazy": [
-    "https://novystavebnizakon.gov.cz/media/5qoc2xxt/tabulka_identifikace_zaměstnanců.xlsx",
-    "https://novystavebnizakon.gov.cz/media/sfelty5x/prezentace_2_identifikace_zamestnanců_ku.pdf",
-    "https://novystavebnizakon.gov.cz/media/1pipqvya/tabulka_identifikace_zaměstnanců_ku.xlsx"
+    "https://nsz.gov.cz/media/5qoc2xxt/tabulka_identifikace_zaměstnanců.xlsx",
+    "https://nsz.gov.cz/media/sfelty5x/prezentace_2_identifikace_zamestnanců_ku.pdf",
+    "https://nsz.gov.cz/media/1pipqvya/tabulka_identifikace_zaměstnanců_ku.xlsx"
    ],
    "medailonek": "Návod MMR pro tajemníky, kdo k 1. 1. 2028 přejde na úřad rozvoje území kraje: sedm snímků a pracovní tabulka v Excelu, obojí i ve verzi pro krajské úřady. Rozhoduje převažující činnost ke 31. 12. 2027, ne název pozice. Zaměstnanci se v pěti krocích řadí do tří skupin (přechází, posoudit podle podílu, zůstává u obce); prezentace řeší i sporné situace, například sdílenou administrativu nebo agendu rozdělenou mezi více lidí. Shrnuje zákonné garance (plat nejméně na dosavadní úrovni, bez zkušební doby) a upozorňuje, že kdo přechod odmítne, musí dát výpověď a odstupné nedostane. Tabulka se vyplňuje bez jmen a sčítá úvazky po skupinách; stav k projednávání v Senátu.",
    "temata": [
@@ -3948,7 +3904,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/poradna/materialy-ze-skoleni/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/poradna/materialy-ze-skoleni/",
    "dalsi_odkazy": [],
    "medailonek": "Stránka MMR s prezentacemi z podzimních regionálních školení k novele pro úředníky. V době ověření tu byly prezentace k novele na úseku stavebního řádu (15. 10. 2026) a na úseku územního plánování (12. 10. 2026).",
    "temata": [
@@ -3965,7 +3921,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-10-15",
-   "url": "https://novystavebnizakon.gov.cz/media/y3keegzx/školení-sú_podzim-2026_15102026.pdf",
+   "url": "https://nsz.gov.cz/media/y3keegzx/školení-sú_podzim-2026_15102026.pdf",
    "dalsi_odkazy": [],
    "medailonek": "Prezentace Odboru stavebního řádu MMR z regionálních školení pro úředníky (verze z 15. 10. 2026, 248 snímků). Prochází účinnost a přechodná ustanovení, soustavu stavební správy a kvalifikační požadavky, ochranu veřejných zájmů a dotčené orgány, druhy staveb, dokumentaci, řízení o povolení a zrychlené řízení, kolaudaci, odstraňování staveb a dodatečné povolení, přestupky a opravné prostředky.",
    "temata": [
@@ -3983,7 +3939,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-10-12",
-   "url": "https://novystavebnizakon.gov.cz/media/cgmhzb0c/skolení-novely-sz-uzemni-planovani-pardubice-upravena.pdf",
+   "url": "https://nsz.gov.cz/media/cgmhzb0c/skolení-novely-sz-uzemni-planovani-pardubice-upravena.pdf",
    "dalsi_odkazy": [],
    "medailonek": "Prezentace odborů územního plánování a implementace státní stavební správy MMR ze školení v Pardubicích (upravená verze, 208 snímků). Zásadní změny, pořizování a nástroje územního plánování, zastavitelné území, územní opatření, plánovací smlouvy, náhrady za změnu v území, NGÚP a soudní přezkum, změny příloh a jiných zákonů a podrobně přechodná ustanovení, včetně těch k úředníkům v území.",
    "temata": [
@@ -4002,7 +3958,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/sekce-pro-uredniky/poradna/terminy-skoleni-a-registrace/",
+   "url": "https://nsz.gov.cz/sekce-pro-uredniky/poradna/terminy-skoleni-a-registrace/",
    "dalsi_odkazy": [],
    "medailonek": "Přehled bezplatných regionálních školení MMR k novele pro úředníky stavebních úřadů, dotčených orgánů a další pracovníky obcí a krajů, vždy zvlášť pro územní plánování a stavební řád. Běží od 7. 10. do 3. 12. 2026 po dvojicích krajů, online i prezenčně; u termínů je místo a odkaz na registraci.",
    "temata": [
@@ -4019,7 +3975,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/novinky/kde-se-s-nami-potkate/",
+   "url": "https://nsz.gov.cz/novinky/kde-se-s-nami-potkate/",
    "dalsi_odkazy": [],
    "medailonek": "Kalendář akcí, na kterých vystupují zástupci MMR: školení, setkání s tajemníky v krajích, porady a konference. U každé akce je místo, čas a krátký popis; uzavřené akce jsou označené, u otevřených je uvedeno, kde se přihlásit.",
    "temata": [
@@ -4037,10 +3993,10 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-01-26",
-   "url": "https://novystavebnizakon.gov.cz/transformace-stavebni-spravy/vladni-zmocnenkyne/",
+   "url": "https://nsz.gov.cz/transformace-stavebni-spravy/vladni-zmocnenkyne/",
    "dalsi_odkazy": [
-    "https://novystavebnizakon.gov.cz/media/e4vbsajo/usneseni_2026_59.pdf",
-    "https://novystavebnizakon.gov.cz/media/e4vbsajx/priloha_usneseni_2026_59_1.pdf"
+    "https://nsz.gov.cz/media/e4vbsajo/usneseni_2026_59.pdf",
+    "https://nsz.gov.cz/media/e4vbsajx/priloha_usneseni_2026_59_1.pdf"
    ],
    "medailonek": "Vláda 26. 1. 2026 usnesením č. 59 vytvořila funkci vládního zmocněnce pro implementaci stavebního práva a jmenovala do ní Hanu Landovou. Podle statutu zmocněnec není správním orgánem; koordinuje implementaci novely mezi resorty, kraji a obcemi, sleduje praxi povolování, spolupracuje s Úřadem rozvoje území na sjednocení rozhodovací praxe a se samosprávami, komorami a investory. Karta odkazuje i přímo na usnesení a statut.",
    "temata": [
@@ -4057,7 +4013,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": null,
-   "url": "https://novystavebnizakon.gov.cz/media/e4vbsajp/prezentace-mmr_final_nsz_dopis_obce_final.pdf",
+   "url": "https://nsz.gov.cz/media/e4vbsajp/prezentace-mmr_final_nsz_dopis_obce_final.pdf",
    "dalsi_odkazy": [],
    "medailonek": "Šestnáct snímků MMR z dubna 2026: důvody a principy novely, přínosy pro samosprávy a pro stavební řízení, harmonogram legislativy a čtyři fáze implementace do poloviny roku 2031, expertní skupiny projektu, plán digitalizace (Portál stavebníka a ISSŘ v udržovacím režimu do konce roku 2030, DSŘ 2.0 v roce 2031) a pět snímků otázek a odpovědí, mimo jiné k přechodu úředníků, nákladům reorganizace a detašovaným pracovištím. Odráží stav návrhu k dubnu 2026.",
    "temata": [
@@ -4076,7 +4032,7 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-04-20",
-   "url": "https://novystavebnizakon.gov.cz/media/o12fcca3/prezentace-kpn-20042026-2.pdf",
+   "url": "https://nsz.gov.cz/media/o12fcca3/prezentace-kpn-20042026-2.pdf",
    "dalsi_odkazy": [],
    "medailonek": "Prezentace Hany Landové ke komplexnímu pozměňovacímu návrhu z dubna 2026 (21 snímků). Hlavní teze, nové základní zásady, integrace veřejných zájmů do stavebního úřadu, co návrh znamená pro kraj, obec a stavebníky, a modelové případy: soubor bytových domů, nemocnice, rodinný dům v ochranném pásmu památkové zóny, změna záměru, kolaudace a náhradní výstavba po povodni.",
    "temata": [
@@ -4094,10 +4050,10 @@
    "vydavatel": "Ministerstvo pro místní rozvoj",
    "autor": null,
    "datum": "2026-09-08",
-   "url": "https://novystavebnizakon.gov.cz/media/hqmnvyw1/2026-09-08_egovernemnt_pavel-krystof.pdf",
+   "url": "https://nsz.gov.cz/media/hqmnvyw1/2026-09-08_egovernemnt_pavel-krystof.pdf",
    "dalsi_odkazy": [
-    "https://novystavebnizakon.gov.cz/media/xumh1dis/2026-09-08_egovernemnt_tomas-bezouska.pdf",
-    "https://novystavebnizakon.gov.cz/novinky/tiskove-zpravy-a-aktuality/transformace-stavebni-spravy-na-konferenci-e-governement-v-mikulove/"
+    "https://nsz.gov.cz/media/xumh1dis/2026-09-08_egovernemnt_tomas-bezouska.pdf",
+    "https://nsz.gov.cz/novinky/tiskove-zpravy-a-aktuality/transformace-stavebni-spravy-na-konferenci-e-governement-v-mikulove/"
    ],
    "medailonek": "Dvě prezentace MMR z konference magazínu Egovernment. Náměstek Pavel Kryštof shrnuje novou soustavu úřadů rozvoje území, integraci dotčených orgánů a dopady na informační systémy: Portál stavebníka, ISSŘ a NGÚP přecházejí od 1. 1. 2027 na Úřad rozvoje území a pro agendové systémy stavebních úřadů (například VITA, VERA) se připravuje koncepce migrace, která má vyjít během roku 2026. Tomáš Bezouška představuje spisovou rozluku podle § 68a archivního zákona, zásady metodiky a postup přípravy obce.",
    "temata": [
@@ -4118,7 +4074,7 @@
    "datum": "2026-04-20",
    "url": "https://www.mmr.gov.cz/cs/ministerstvo/stavebni-pravo/stavebni-zakon-2026/otazky-a-odpovedi",
    "dalsi_odkazy": [],
-   "medailonek": "Starší soubor zhruba 45 otázek a odpovědí MMR k tehdy projednávané novele, naposledy aktualizovaný 20. dubna 2026. Týká se důvodů novely, principu jednoho řízení a jednoho úřadu, postavení obcí a krajů, digitalizace, ochrany přírody a památek, práv sousedů a veřejnosti, černých staveb a přechodných ustanovení. Odpovědi odrážejí stav návrhu k dubnu 2026; novější FAQ je na webu novystavebnizakon.gov.cz.",
+   "medailonek": "Starší soubor zhruba 45 otázek a odpovědí MMR k tehdy projednávané novele, naposledy aktualizovaný 20. dubna 2026. Týká se důvodů novely, principu jednoho řízení a jednoho úřadu, postavení obcí a krajů, digitalizace, ochrany přírody a památek, práv sousedů a veřejnosti, černých staveb a přechodných ustanovení. Odpovědi odrážejí stav návrhu k dubnu 2026; novější FAQ je na webu nsz.gov.cz.",
    "temata": [],
    "kopie": false,
    "soubory": []

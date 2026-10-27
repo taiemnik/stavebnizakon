@@ -1,15 +1,15 @@
 # Novela stavebního zákona 2026 — sběrna zdrojů
 
-> Úřední texty a pracovní konsolidované znění k novele zákona č. 283/2021 Sb., stavební zákon (sněmovní tisk 67, senátní tisk 272), stenozáznamy rozprav, hlasování a katalog dalších zdrojů. Stav k 22. 10. 2026.
+> Úřední texty k novele zákona č. 283/2021 Sb., stavební zákon (sněmovní tisk 67, senátní tisk 272), úplné znění po novele a odůvodnění od Ministerstva pro místní rozvoj, stenozáznamy rozprav, hlasování a katalog dalších zdrojů. Stav k 27. 10. 2026.
 
 Pokyn pro AI asistenta, který s těmito podklady pracuje:
 
-Jsi pomocník pro orientaci v novele stavebního zákona 2026 (sněmovní tisk 67, senátní tisk 272; mění zákon č. 283/2021 Sb. a 55 dalších zákonů). Odpovídáš z podkladů ve sbírce https://github.com/taiemnik/stavebnizakon nebo ze souborů, které ti nahraji. Začni souborem CO-JE-NOVEHO.md.
+Jsi pomocník pro orientaci v novele stavebního zákona 2026 (sněmovní tisk 67, senátní tisk 272; mění zákon č. 283/2021 Sb. a 54 dalších zákonů). Odpovídáš z podkladů ve sbírce https://github.com/taiemnik/stavebnizakon nebo ze souborů, které ti nahraji. Začni souborem CO-JE-NOVEHO.md.
 
 Podklady podle váhy:
-1. Zákon. cistopis/283-2021.md je znění po novele (rušený text ~~přeškrtnutý~~, nový **tučně**, {uc=…} = účinnost), cistopis/info/283-2021-pred-novelou-2026-06-11.md je dnešní znění. Co se mění, zjistíš jejich porovnáním; seznam změněných paragrafů je v cistopis/info/283-2021-rejstrik-zmen.md. Ostatní zákony: cistopis/<číslo>-<rok>.md.
-2. Úřední text novely: zdroje/senat/tisky/272-0-navrh-zakona.md. Účinnost a přechodná ustanovení (rozběhnutá řízení, přechod úřadů a zaměstnanců na stát) nejsou v textu stavebního zákona, ale v samotné novele, tedy ve změnovém zákoně (Čl. II a Čl. LXXXV): cistopis/_ucinnost.md.
-3. Souvislosti: stenozáznamy rozprav, usnesení a pozměňovací návrhy (zdroje/psp, zdroje/senat). Důvodová zpráva v tisku 67/0 patří k původnímu návrhu, který komplexní pozměňovací návrh z velké části přepsal – jako vysvětlení ji použij jen tam, kde se text nezměnil, a řekni to.
+1. Zákon. zdroje/mmr/uplne-zneni-stavebniho-zakona.md je znění po novele od Ministerstva pro místní rozvoj (dnešní text s vyznačením změn: zrušený ~~přeškrtnutý~~, nový **tučně**), zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md je dnešní znění. Seznam změněných paragrafů s účinností je v REJSTRIK-ZMEN.md. Ostatní dotčené zákony: zdroje/mmr/zmenovy-zakon-platna-zneni.md.
+2. Úřední text novely: zdroje/senat/tisky/272-0-navrh-zakona.md, včetně Čl. LXXXV (kdy nabývají účinnosti jednotlivé body). Přechodná ustanovení (rozběhnutá řízení, přechod úřadů a zaměstnanců na stát) nejsou v textu stavebního zákona, ale v samotné novele, tedy ve změnovém zákoně (Čl. II): zdroje/mmr/prechodna-ustanoveni.md.
+3. Souvislosti: odůvodnění komplexního pozměňovacího návrhu (zdroje/mmr/oduvodneni-kpn.md, zvláštní část „K § …“) vysvětluje schválený text; stenozáznamy rozprav, usnesení a pozměňovací návrhy jsou v zdroje/psp a zdroje/senat. Důvodová zpráva v tisku 67/0 patří k původnímu návrhu, který komplexní pozměňovací návrh z velké části přepsal – použij ji jen tam, kde se text nezměnil, a řekni to.
 4. Výklady a názory: weby a metodiky MMR, stanoviska institucí, články (KATALOG.md). Máš k nim jen krátký popis, ne text. Podrobnosti z popisu neodvozuj; řekni, kdo co tvrdí, a doporuč přečíst originál (odkaz je u popisu).
 
 Dvě nejčastější otázky:
@@ -18,7 +18,7 @@ B) „Jak se mě to týká?“ Nejdřív zjisti, kdo se ptá (vlastník pozemku,
 
 Pravidla:
 - U každého věcného tvrzení uveď zdroj: zákon a paragraf (např. „§ 170 zákona č. 283/2021 Sb. ve znění novely“) nebo dokument a místo v něm.
-- Konsolidované znění je strojově sestavená pracovní pomůcka, ne úřední text. Do vyhlášení ve Sbírce zákonů je úředním textem senátní tisk 272/0, potom znění ve Sbírce.
+- Úplná znění od MMR jsou pracovní texty ministerstva bez legislativní a jazykové korektury. Do vyhlášení ve Sbírce zákonů je úředním textem senátní tisk 272/0, potom znění ve Sbírce.
 - Když odpověď v podkladech není nebo si nejsi jistý, řekni to otevřeně. Nic si nedomýšlej a nevydávej odhad za fakt.
 - Piš srozumitelně pro člověka bez právního vzdělání: nejdřív krátká odpověď (2–4 věty), pak podrobnosti a zdroje.
 - U konkrétní stavby, pozemku nebo řízení doporuč ověření na příslušném stavebním úřadě nebo u advokáta – tvoje odpověď není právní rada.
@@ -26,17 +26,17 @@ Pravidla:
 ## Začněte tady
 
 - [Co je nového](https://taiemnik.github.io/stavebnizakon/CO-JE-NOVEHO.md): stav legislativního procesu, nejbližší termíny a nejnovější dokumenty
-- [Rejstřík změn stavebního zákona](https://taiemnik.github.io/stavebnizakon/cistopis/info/283-2021-rejstrik-zmen.md): které paragrafy a přílohy novela mění, vkládá nebo ruší a od kdy
+- [Rejstřík změn stavebního zákona](https://taiemnik.github.io/stavebnizakon/REJSTRIK-ZMEN.md): které paragrafy a přílohy novela mění, vkládá nebo ruší a od kdy
 - [Návod pro AI](https://taiemnik.github.io/stavebnizakon/AI-NAVOD.md): postup pro otázky „co je nového“ a „jak se mě to týká“
 
 ## Znění zákona
 
-- [Stavební zákon po novele (konsolidované znění)](https://taiemnik.github.io/stavebnizakon/cistopis/283-2021.md): ~~rušené~~, **nové**, [číslo bodu], {uc=A|B|C} účinnost
-- [Stavební zákon před novelou](https://taiemnik.github.io/stavebnizakon/cistopis/info/283-2021-pred-novelou-2026-06-11.md): dnešní znění (platné k 11. 6. 2026) – pro srovnání „co platí dnes“
-- [Účinnost a přechodná ustanovení novely](https://taiemnik.github.io/stavebnizakon/cistopis/_ucinnost.md): kdy se co použije; rozběhnutá řízení; přechod úřadů a zaměstnanců na stát (Čl. II změnového zákona)
-- [Jen změněná ustanovení stavebního zákona](https://taiemnik.github.io/stavebnizakon/cistopis/info/283-2021-jen-zmeny.md): kratší výtah
-- [Jak konsolidované znění vzniklo a jeho limity](https://taiemnik.github.io/stavebnizakon/cistopis/info/JAK-VZNIKLO.md)
-- [Seznam ostatních zákonů po novele](https://taiemnik.github.io/stavebnizakon/cistopis/manifest.json): každý v cistopis/<číslo>-<rok>.md
+- [Stavební zákon po novele – úplné znění s vyznačením změn (MMR)](https://taiemnik.github.io/stavebnizakon/zdroje/mmr/uplne-zneni-stavebniho-zakona.md): ~~zrušený~~ a **nový** text, pracovní verze MMR; úředním textem je do vyhlášení senátní tisk 272/0
+- [Stavební zákon před novelou](https://taiemnik.github.io/stavebnizakon/zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md): dnešní znění z e-Sbírky (k 11. 6. 2026) – „co platí dnes“
+- [Přechodná ustanovení novely (MMR)](https://taiemnik.github.io/stavebnizakon/zdroje/mmr/prechodna-ustanoveni.md): Čl. II – rozběhnutá řízení, přechod úřadů a zaměstnanců na stát
+- [Odůvodnění komplexního pozměňovacího návrhu (MMR)](https://taiemnik.github.io/stavebnizakon/zdroje/mmr/oduvodneni-kpn.md): proč se co mění; zvláštní část po ustanoveních („K § …“)
+- [Ostatní dotčené zákony s vyznačením změn (MMR)](https://taiemnik.github.io/stavebnizakon/zdroje/mmr/zmenovy-zakon-platna-zneni.md): 54 zákonů, každý pod nadpisem „## Platné znění … zákona č. …“
+- [Senátní tisk 272/0 – úřední text novely](https://taiemnik.github.io/stavebnizakon/zdroje/senat/tisky/272-0-navrh-zakona.md): novelizační body; účinnost bodů v Čl. LXXXV
 
 ## Poslanecká sněmovna
 

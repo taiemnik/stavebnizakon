@@ -1,12 +1,12 @@
 # Stavební zákon — rejstřík změn novelou 2026
 
-Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., které novela (senátní tisk 272/0) mění, nově vkládá nebo ruší. Slouží k rychlé odpovědi na otázku „co je nového“ a k nalezení místa v textu; nic nehodnotí. Celý text: `cistopis/283-2021.md` (po novele, změny vyznačené) a `cistopis/info/283-2021-pred-novelou-2026-06-11.md` (dnešní znění).
+Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., které novela (senátní tisk 272/0) mění, nově vkládá nebo ruší, podle úplného znění od Ministerstva pro místní rozvoj. Slouží k rychlé odpovědi na otázku „co je nového“ a k nalezení místa v textu; nic nehodnotí. Celý text: `zdroje/mmr/uplne-zneni-stavebniho-zakona.md` (po novele, změny vyznačené) a `zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md` (dnešní znění).
 
-- **Účinnost:** 1. 1. 2027 obecně; část bodů prvním dnem měsíce po vyhlášení ve Sbírce; část až 1. 1. 2028 (`cistopis/_ucinnost.md`).
-- **Přechodná ustanovení** (rozběhnutá řízení, přechod úřadů a zaměstnanců na stát) nejsou součástí stavebního zákona, ale samotné novely (změnového zákona, Čl. II) – viz `cistopis/_ucinnost.md`.
+- **Účinnost:** podle Čl. LXXXV senátního tisku 272/0 – obecně 1. 1. 2027; část bodů prvním dnem měsíce po vyhlášení ve Sbírce; část až 1. 1. 2028.
+- **Přechodná ustanovení** (rozběhnutá řízení, přechod úřadů a zaměstnanců na stát) nejsou součástí stavebního zákona, ale samotné novely (změnového zákona, Čl. II) – viz `zdroje/mmr/prechodna-ustanoveni.md`.
 - **Bodů novely:** kolik novelizačních bodů senátního tisku 272/0 (Čl. I) se paragrafu týká.
 
-**Souhrn:** změněno 222 paragrafů, nově vloženo 20, nové znění celého paragrafu 27, zrušeno 24, změněných příloh 8.
+**Souhrn:** změněno 224 paragrafů, nově vloženo 20, nové znění celého paragrafu 26, zrušeno 25, změněných příloh 8.
 
 ## Část první – Úvodní ustanovení
 
@@ -14,7 +14,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 
 | Ustanovení | Nadpis po novele | Změna | Účinnost | Bodů novely |
 |---|---|---|---|---|
-| § 1 | Předmět a účel zákona (dříve: Předmět úpravy) | změněn | 1. 1. 2027 | 3 |
+| § 1 | Předmět a účel zákona (nadpis upraven) | změněn | 1. 1. 2027 | 3 |
 | § 1a | Základní zásady | nový | 1. 1. 2027 | 1 |
 | § 1b | Ochrana veřejných zájmů | nový | 1. 1. 2027 | 1 |
 | § 2 | Dotčené orgány | změněn | 1. 1. 2027 | 3 |
@@ -55,19 +55,19 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 22 | Ministerstvo obrany | změněn | 1. 1. 2027 | 3 |
 | § 23 | Kraj | nové znění celého paragrafu | 1. 1. 2027 | 1 |
 | § 24 | Zastupitelstvo kraje a rada kraje | změněn | 1. 1. 2027 | 7 |
-| § 25 | (bez nadpisu) | nové znění celého paragrafu | 1. 1. 2027 | 1 |
+| § 25 | Společenství obcí | nové znění celého paragrafu | 1. 1. 2027 | 1 |
 | § 26 | Obec | nové znění celého paragrafu | 1. 1. 2027 | 1 |
 | § 27 | Zastupitelstvo obce a rada obce | změněn | 1. 1. 2027 | 9 |
-| § 28 | (bez nadpisu) | nové znění celého paragrafu | 1. 1. 2027 | 1 |
+| § 28 | Působnost na území hlavního města Prahy | nové znění celého paragrafu | 1. 1. 2027 | 1 |
 | § 29 | Ústav územního rozvoje | zrušen | 1. 1. 2027 | 1 |
 
 ### Hlava III – Působnost ve věcech stavebního řádu
 
 | Ustanovení | Nadpis po novele | Změna | Účinnost | Bodů novely |
 |---|---|---|---|---|
-| § 30 | Obecná ustanovení | nové znění celého paragrafu | 1. 1. 2027 | 1 |
+| § 30 | Obecná ustanovení | zrušen | 1. 1. 2027 | 1 |
 | § 30a | Kvalifikační požadavky pro výkon činnosti na úseku stavebního řádu | zrušen | 1. 1. 2027 | 1 |
-| § 31 | (bez nadpisu) | nové znění celého paragrafu | 1. 1. 2027 | 1 |
+| § 31 | Metodická činnost | nové znění celého paragrafu | 1. 1. 2027 | 1 |
 | § 32 | Úřad | nové znění celého paragrafu | 1. 1. 2027 | 1 |
 | § 32a | Ministerstvo dopravy | zrušen | 1. 1. 2027 | 1 |
 | § 32b | Ministerstvo průmyslu a obchodu | zrušen | 1. 1. 2027 | 1 |
@@ -129,7 +129,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 62 | (bez nadpisu) | změněn | 1. 1. 2027 | 3 |
 | § 63 | Údaje o území | změněn | 1. 1. 2027 | 3 |
 | § 64 | Poskytování údajů o území | změněn | 1. 1. 2027 | 1 |
-| § 65 | Aktualizace územně analytických podkladů (dříve: Pořizování a aktualizace územně analytických podkladů) | změněn | 1. 1. 2027 | 4 |
+| § 65 | Aktualizace územně analytických podkladů (dříve: Pořizování a aktualizace) | změněn | 1. 1. 2027 | 4 |
 | § 66 | Projednání územně analytických podkladů | zrušen | 1. 1. 2027 | 1 |
 | § 68 | Pořízení | změněn | 1. 1. 2027 | 2 |
 | § 69 | Prověření územní studie | změněn | 1. 1. 2027 | 1 |
@@ -157,18 +157,18 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 89 | (bez nadpisu) | změněn | 1. 1. 2027 | 2 |
 | § 90 | (bez nadpisu) | změněn | 1. 1. 2027 | 2 |
 | § 91 | (bez nadpisu) | zrušen | 1. 1. 2027 | 1 |
-| § 92 | (bez nadpisu) | změněn | 1. 1. 2027 | 2 |
+| § 92 | Úhrada nákladů | změněn | 1. 1. 2027 | 2 |
 | § 93 | Návrh územně plánovací dokumentace | změněn | 1. 1. 2027 | 5 |
 | § 94 | Společné jednání | zrušen | 1. 1. 2027 | 1 |
 | § 95 | Přeshraniční konzultace | změněn | 1. 1. 2027 | 1 |
 | § 96 | Veřejné projednání | změněn | 1. 1. 2027 | 5 |
-| § 97 | Připomínky | změněn | 1. 1. 2027 | 1 |
+| § 97 | Připomínky a stanoviska | změněn | 1. 1. 2027 | 1 |
 | § 98 | Vyhodnocení výsledků projednání | změněn | 1. 1. 2027 | 2 |
 | § 99 | Informování zastupitelstva | zrušen | 1. 1. 2027 | 1 |
 | § 100 | Stanovisko k návrhu koncepce | změněn | 1. 1. 2027 | 1 |
 | § 101 | Stanovisko nadřízeného orgánu | změněn | 1. 1. 2027 | 2 |
 | § 102 | (bez nadpisu) | změněn | 1. 1. 2027 | 2 |
-| § 103 | (bez nadpisu) | změněn | 1. 1. 2027 | 3 |
+| § 103 | Podstatná úprava | změněn | 1. 1. 2027 | 3 |
 | § 104 | (bez nadpisu) | změněn | 1. 1. 2027 | 4 |
 | § 105 | (bez nadpisu) | změněn | 1. 1. 2027 | 3 |
 | § 106 | Vyhodnocování uplatňování územně plánovací dokumentace | zrušen | 1. 1. 2027 | 1 |
@@ -177,7 +177,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 109 | Rozhodnutí o změně | změněn | 1. 1. 2027 | 9 |
 | § 110 | Posouzení podnětu | změněn | 1. 1. 2027 | 3 |
 | § 111 | Zpracování a projednání změny | změněn | 1. 1. 2027 | 7 |
-| § 111a | (bez nadpisu) | nový | 1. 1. 2027 | 1 |
+| § 111a | Nepodstatná změna v zastavitelném území | nový | 1. 1. 2027 | 1 |
 | § 112 | Zvláštní postupy | změněn | 1. 1. 2027 | 1 |
 | § 113 | Zrušení územně plánovací dokumentace schvalujícím orgánem | změněn | 1. 1. 2027 | 2 |
 | § 114 | Následky zrušení územně plánovací dokumentace | změněn | 1. 1. 2027 | 7 |
@@ -191,7 +191,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 122 | (bez nadpisu) | změněn | 1. 1. 2027 | 4 |
 | § 123 | Podmínky vydání | změněn | 1. 1. 2027 | 2 |
 | § 125 | Podmínky vydání | změněn | 1. 1. 2027 | 1 |
-| § 128 | Vydání | změněn | 1. 1. 2027 | 6 |
+| § 128 | Vydání a zrušení | změněn | 1. 1. 2027 | 6 |
 | § 129 | Výjimky | změněn | 1. 1. 2027 | 1 |
 | § 130 | Úvodní ustanovení | změněn | 1. 1. 2027 | 3 |
 | § 131 | Obsah plánovací smlouvy | změněn | 1. 1. 2027 | 2 |
@@ -214,12 +214,12 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 142 | Uliční prostranství | změněn | 1. 1. 2027 | 1 |
 | § 143 | Obecné požadavky | změněn | 1. 1. 2027 | 2 |
 | § 144 | Odstupy staveb | změněn | 1. 1. 2027 | 1 |
-| § 144a | Fotovoltaické výrobny elektřiny a stavební úpravy pro instalaci využívající obnovitelný zdroj energie (dříve: Zvláštní požadavky) | změněn | 1. 1. 2027 | 4 |
+| § 144a | (bez nadpisu) | změněn | 1. 1. 2027 | 4 |
 | § 144b | Stavby pro reklamu a reklamní zařízení | nový | 1. 1. 2027 | 1 |
 | § 144c | Pohoda bydlení | nový | 1. 1. 2027 | 1 |
-| § 144d | (bez nadpisu) | nový | 1. 1. 2027 | 1 |
+| § 144d | Účinky stávajících staveb a zařízení | nový | 1. 1. 2027 | 1 |
 | § 148 | Požadavky na ochranu zdraví a životního prostředí | změněn | 1. 1. 2027 | 5 |
-| § 149 | Požadavky na bezpečnost a přístupnost při užívání, provozu a údržbě | změněn | 1. 1. 2027 | 1 |
+| § 149 | (bez nadpisu) | změněn | 1. 1. 2027 | 1 |
 | § 150 | Požadavky na úsporu energie | změněn | 1. 1. 2027 | 1 |
 | § 152 | Podrobné vymezení požadavků na výstavbu | změněn | 1. 1. 2027 | 2 |
 | § 152a | Určené technické normy ve stavebnictví | nový | 1. 1. 2027 | 1 |
@@ -239,7 +239,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 158 | Obsah dokumentace | změněn | 1. 1. 2027 | 2 |
 | § 159 | Provádění a odstraňování staveb, zařízení a terénních úprav | změněn | 1. 1. 2027 | 4 |
 
-### Hlava V – Povinnosti osob při přípravě, provádění, užívání a odstraňování staveb, zařízení a terénních úprav
+### Hlava V – *povinnosti osob při přípravě, provádění, užívání a odstraňování*
 
 | Ustanovení | Nadpis po novele | Změna | Účinnost | Bodů novely |
 |---|---|---|---|---|
@@ -278,7 +278,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 177 | Žádost | změněn | 1. 1. 2027 | 1 |
 | § 178 | Lhůta pro vydání | změněn | 1. 1. 2027 | 4 |
 | § 179 | Nové vyjádření a závazné stanovisko dotčeného orgánu | změněn | 1. 1. 2027; 1. den měsíce po vyhlášení | 2 |
-| § 179a | (bez nadpisu) | nové znění celého paragrafu | 1. den měsíce po vyhlášení | 1 |
+| § 179a | Přezkum vyjádření a závazného stanoviska v přezkumném řízení | nové znění celého paragrafu | 1. den měsíce po vyhlášení | 1 |
 | § 180 | Žádost | změněn | 1. 1. 2027 | 1 |
 | § 181 | Lhůta a způsob doručení | změněn | 1. 1. 2027 | 3 |
 
@@ -292,7 +292,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 185 | Vady žádosti | změněn | 1. 1. 2027 | 3 |
 | § 186 | Závěr zjišťovacího řízení | změněn | 1. 1. 2027 | 1 |
 | § 187 | Souhlas vlastníka | změněn | 1. den měsíce po vyhlášení | 5 |
-| § 188 | Vyrozumění o zahájení řízení | změněn | 1. den měsíce po vyhlášení | 4 |
+| § 188 | Vyrozumění o zahájení řízení a doručování | změněn | 1. den měsíce po vyhlášení | 4 |
 | § 189 | Ústní jednání | změněn | 1. den měsíce po vyhlášení | 2 |
 | § 190 | Námitky účastníků řízení | změněn | 1. 1. 2027 | 5 |
 | § 190a | Námitka podjatosti úřední osoby | nový | 1. den měsíce po vyhlášení | 1 |
@@ -318,7 +318,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 216 | Podmínky | zrušen | 1. 1. 2027 | 1 |
 | § 217 | Povolení dělení nebo scelování pozemků | zrušen | 1. 1. 2027 | 1 |
 | § 219 | Návrh opatření obecné povahy o stanovení ochranného pásma | změněn | 1. 1. 2027 | 3 |
-| § 220 | Opatření obecné povahy nebo rozhodnutí o stanovení ochranného pásma | změněn | 1. 1. 2027 | 2 |
+| § 220 | (bez nadpisu) | změněn | 1. 1. 2027 | 2 |
 | § 221 | Obecná ustanovení | změněn | 1. 1. 2027 | 2 |
 | § 223 | Obsah rámcového povolení | změněn | 1. 1. 2027 | 1 |
 | § 224 | (bez nadpisu) | změněn | 1. 1. 2027; 1. den měsíce po vyhlášení | 5 |
@@ -389,6 +389,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 267 | Základní ustanovení | změněn | 1. 1. 2027 | 3 |
 | § 268 | Portál stavebníka | změněn | 1. 1. 2027 | 2 |
 | § 269 | Národní geoportál územního plánování | změněn | 1. 1. 2027 | 4 |
+| § 270 | Evidence stavebních postupů | změněn | viz Čl. LXXXV | — |
 | § 271 | Evidence elektronických dokumentací | změněn | 1. 1. 2027 | 2 |
 | § 272 | Přístup do evidencí | změněn | 1. 1. 2027 | 2 |
 | § 273 | Informační systém identifikačního čísla stavby | změněn | 1. 1. 2027 | 1 |
@@ -408,7 +409,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 283 | (bez nadpisu) | změněn | 1. den měsíce po vyhlášení | 1 |
 | § 284 | Práva a povinnosti autorizovaného inspektora | změněn | 1. den měsíce po vyhlášení | 1 |
 | § 285 | Příprava a provádění zkoušek | změněn | 1. 1. 2027 | 1 |
-| § 286 | Působnost Úřadu (dříve: Působnost ministerstva) | změněn | 1. 1. 2027 | 2 |
+| § 286 | Působnost Úřadu (nadpis upraven) | změněn | 1. 1. 2027 | 2 |
 
 ## Část devátá – Kontrola a opatření k nápravě
 
@@ -429,7 +430,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 298 | Působnost | nové znění celého paragrafu | 1. 1. 2027 | 1 |
 | § 299 | Nápravná opatření | změněn | 1. 1. 2027 | 1 |
 
-### Hlava III – Kontrola výkonu přenesené působnosti při vydávání prováděcího právního předpisu
+### Hlava III – *kontrola výkonu přenesené působnosti při vydávání*
 
 | Ustanovení | Nadpis po novele | Změna | Účinnost | Bodů novely |
 |---|---|---|---|---|
@@ -451,7 +452,7 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 | § 306 | Lhůta pro podání žaloby | změněn | 1. den měsíce po vyhlášení | 1 |
 | § 307 | Nepřípustnost | změněn | 1. den měsíce po vyhlášení | 3 |
 | § 308 | Odkladný účinek | nové znění celého paragrafu | 1. den měsíce po vyhlášení | 1 |
-| § 308a | (bez nadpisu) | nový | 1. den měsíce po vyhlášení | 1 |
+| § 308a | Soudní smír | nový | 1. den měsíce po vyhlášení | 1 |
 | § 309 | Rozhodnutí o návrhu | nové znění celého paragrafu | 1. den měsíce po vyhlášení | 1 |
 | § 310 | Příslušnost (dříve: Přezkum územního rozvojového plánu) | změněn | 1. 1. 2027; 1. den měsíce po vyhlášení | 2 |
 
@@ -467,9 +468,10 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 
 | Ustanovení | Nadpis po novele | Změna | Účinnost | Bodů novely |
 |---|---|---|---|---|
-| § 314 | (bez nadpisu) | změněn | 1. 1. 2027 | 1 |
+| § 313 | (bez nadpisu) | změněn | viz Čl. LXXXV | — |
 | § 316 | Obecná ustanovení | změněn | 1. 1. 2027 | 1 |
 | § 322 | Územně plánovací dokumentace schválené přede dnem 1. ledna 2007 | změněn | 1. 1. 2027 | 1 |
+| § 323 | Pořizování územně plánovací dokumentace | změněn | viz Čl. LXXXV | — |
 | § 324 | Nepoužití některých částí územně plánovací dokumentace | změněn | 1. 1. 2027 | 1 |
 | § 330 | (bez nadpisu) | změněn | 1. 1. 2027 | 2 |
 
@@ -479,11 +481,11 @@ Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., kter
 |---|---|---|---|---|
 | § 333 | (bez nadpisu) | změněn | 1. 1. 2027 | 2 |
 
-### Hlava V – Zvláštní ustanovení o použitelnosti zákona v přechodném období
+### Hlava V – *zvláštní ustanovení o použitelnosti zákona v přechodném*
 
 | Ustanovení | Nadpis po novele | Změna | Účinnost | Bodů novely |
 |---|---|---|---|---|
-| § 334b | Použití informačních systémů v přechodném období (dříve: Použití informačních systémů stavební správy v přechodném období) | změněn | 1. 1. 2027 | 10 |
+| § 334b | Použití informačních systémů v přechodném období (nadpis upraven) | změněn | 1. 1. 2027 | 10 |
 
 ## Přílohy
 

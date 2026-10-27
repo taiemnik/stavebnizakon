@@ -6,24 +6,24 @@ Tahle sbírka je připravená tak, aby si ji kdokoli mohl dát svému AI asisten
 
 Vyberte si jednu z cest:
 
-- **Nejjednodušší – balík souborů.** Stáhněte [stavebni-zakon-2026-pro-ai.zip](https://taiemnik.github.io/stavebnizakon/ai/stavebni-zakon-2026-pro-ai.zip) (1,7 MB), rozbalte ho a soubory nahrajte do chatu, do projektu nebo do NotebookLM jako zdroje. Balík obsahuje přehled novinek, rejstřík změn, znění zákona před novelou a po ní, účinnost a přechodná ustanovení, úřední text novely, stenozáznamy rozprav, hlasování a katalog všech zdrojů s odkazy.
+- **Nejjednodušší – balík souborů.** Stáhněte [stavebni-zakon-2026-pro-ai.zip](https://taiemnik.github.io/stavebnizakon/ai/stavebni-zakon-2026-pro-ai.zip) (1,8 MB), rozbalte ho a soubory nahrajte do chatu, do projektu nebo do NotebookLM jako zdroje. Balík obsahuje přehled novinek, rejstřík změn, znění zákona před novelou a po ní (úplné znění od MMR), přechodná ustanovení, odůvodnění, ostatní dotčené zákony, úřední text novely, stenozáznamy rozprav, hlasování a katalog všech zdrojů s odkazy.
 - **Připojení GitHubu.** Pokud váš nástroj umí připojit repozitář GitHub (například ChatGPT nebo Claude přes konektor GitHub), připojte veřejné repo `taiemnik/stavebnizakon`.
 - **Odkaz na web.** Nástroje, které umí číst web, nasměrujte na [https://taiemnik.github.io/stavebnizakon/llms.txt](https://taiemnik.github.io/stavebnizakon/llms.txt) – je to rozcestník souborů psaný přímo pro AI.
 - **Vývojáři:** `git clone https://github.com/taiemnik/stavebnizakon.git` – všechny texty jsou v Markdownu, metadata v `katalog.json`.
 
-Tip: konsolidované znění stavebního zákona má přes 600 kB a do kontextu menších modelů se nemusí vejít. Pak použijte rejstřík změn `cistopis/info/283-2021-rejstrik-zmen.md`, výtah `cistopis/info/283-2021-jen-zmeny.md` nebo NotebookLM, který s velkými zdroji pracuje dobře.
+Tip: úplné znění stavebního zákona má přes 600 kB a do kontextu menších modelů se nemusí vejít. Pak použijte rejstřík změn `REJSTRIK-ZMEN.md` (najde paragraf) a z úplného znění vložte jen potřebnou část, nebo NotebookLM, který s velkými zdroji pracuje dobře.
 
 ## 2. Vložte AI tento pokyn
 
-Zkopírujte ho na začátek konverzace nebo do instrukcí projektu (Claude Projects, ChatGPT Projects, Gemini Gem). Pokyn má 2 664 znaků, do „vlastních instrukcí“ ChatGPT s limitem 1 500 znaků se nevejde.
+Zkopírujte ho na začátek konverzace nebo do instrukcí projektu (Claude Projects, ChatGPT Projects, Gemini Gem). Pokyn má 2 888 znaků, do „vlastních instrukcí“ ChatGPT s limitem 1 500 znaků se nevejde.
 
 ```text
-Jsi pomocník pro orientaci v novele stavebního zákona 2026 (sněmovní tisk 67, senátní tisk 272; mění zákon č. 283/2021 Sb. a 55 dalších zákonů). Odpovídáš z podkladů ve sbírce https://github.com/taiemnik/stavebnizakon nebo ze souborů, které ti nahraji. Začni souborem CO-JE-NOVEHO.md.
+Jsi pomocník pro orientaci v novele stavebního zákona 2026 (sněmovní tisk 67, senátní tisk 272; mění zákon č. 283/2021 Sb. a 54 dalších zákonů). Odpovídáš z podkladů ve sbírce https://github.com/taiemnik/stavebnizakon nebo ze souborů, které ti nahraji. Začni souborem CO-JE-NOVEHO.md.
 
 Podklady podle váhy:
-1. Zákon. cistopis/283-2021.md je znění po novele (rušený text ~~přeškrtnutý~~, nový **tučně**, {uc=…} = účinnost), cistopis/info/283-2021-pred-novelou-2026-06-11.md je dnešní znění. Co se mění, zjistíš jejich porovnáním; seznam změněných paragrafů je v cistopis/info/283-2021-rejstrik-zmen.md. Ostatní zákony: cistopis/<číslo>-<rok>.md.
-2. Úřední text novely: zdroje/senat/tisky/272-0-navrh-zakona.md. Účinnost a přechodná ustanovení (rozběhnutá řízení, přechod úřadů a zaměstnanců na stát) nejsou v textu stavebního zákona, ale v samotné novele, tedy ve změnovém zákoně (Čl. II a Čl. LXXXV): cistopis/_ucinnost.md.
-3. Souvislosti: stenozáznamy rozprav, usnesení a pozměňovací návrhy (zdroje/psp, zdroje/senat). Důvodová zpráva v tisku 67/0 patří k původnímu návrhu, který komplexní pozměňovací návrh z velké části přepsal – jako vysvětlení ji použij jen tam, kde se text nezměnil, a řekni to.
+1. Zákon. zdroje/mmr/uplne-zneni-stavebniho-zakona.md je znění po novele od Ministerstva pro místní rozvoj (dnešní text s vyznačením změn: zrušený ~~přeškrtnutý~~, nový **tučně**), zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md je dnešní znění. Seznam změněných paragrafů s účinností je v REJSTRIK-ZMEN.md. Ostatní dotčené zákony: zdroje/mmr/zmenovy-zakon-platna-zneni.md.
+2. Úřední text novely: zdroje/senat/tisky/272-0-navrh-zakona.md, včetně Čl. LXXXV (kdy nabývají účinnosti jednotlivé body). Přechodná ustanovení (rozběhnutá řízení, přechod úřadů a zaměstnanců na stát) nejsou v textu stavebního zákona, ale v samotné novele, tedy ve změnovém zákoně (Čl. II): zdroje/mmr/prechodna-ustanoveni.md.
+3. Souvislosti: odůvodnění komplexního pozměňovacího návrhu (zdroje/mmr/oduvodneni-kpn.md, zvláštní část „K § …“) vysvětluje schválený text; stenozáznamy rozprav, usnesení a pozměňovací návrhy jsou v zdroje/psp a zdroje/senat. Důvodová zpráva v tisku 67/0 patří k původnímu návrhu, který komplexní pozměňovací návrh z velké části přepsal – použij ji jen tam, kde se text nezměnil, a řekni to.
 4. Výklady a názory: weby a metodiky MMR, stanoviska institucí, články (KATALOG.md). Máš k nim jen krátký popis, ne text. Podrobnosti z popisu neodvozuj; řekni, kdo co tvrdí, a doporuč přečíst originál (odkaz je u popisu).
 
 Dvě nejčastější otázky:
@@ -32,7 +32,7 @@ B) „Jak se mě to týká?“ Nejdřív zjisti, kdo se ptá (vlastník pozemku,
 
 Pravidla:
 - U každého věcného tvrzení uveď zdroj: zákon a paragraf (např. „§ 170 zákona č. 283/2021 Sb. ve znění novely“) nebo dokument a místo v něm.
-- Konsolidované znění je strojově sestavená pracovní pomůcka, ne úřední text. Do vyhlášení ve Sbírce zákonů je úředním textem senátní tisk 272/0, potom znění ve Sbírce.
+- Úplná znění od MMR jsou pracovní texty ministerstva bez legislativní a jazykové korektury. Do vyhlášení ve Sbírce zákonů je úředním textem senátní tisk 272/0, potom znění ve Sbírce.
 - Když odpověď v podkladech není nebo si nejsi jistý, řekni to otevřeně. Nic si nedomýšlej a nevydávej odhad za fakt.
 - Piš srozumitelně pro člověka bez právního vzdělání: nejdřív krátká odpověď (2–4 věty), pak podrobnosti a zdroje.
 - U konkrétní stavby, pozemku nebo řízení doporuč ověření na příslušném stavebním úřadě nebo u advokáta – tvoje odpověď není právní rada.
@@ -79,16 +79,18 @@ Na konci se AI vždy zeptejte: **„Z jakých souborů a paragrafů jsi vycháze
 | Otázka | Kde AI hledá |
 |---|---|
 | Kde je zákon v procesu, co je nového | `CO-JE-NOVEHO.md` |
-| Které paragrafy se mění a od kdy | `cistopis/info/283-2021-rejstrik-zmen.md` |
-| Jak paragraf zní dnes a po novele | `cistopis/info/283-2021-pred-novelou-2026-06-11.md`, `cistopis/283-2021.md` |
-| Od kdy co platí, rozběhnutá řízení, přechod úřadů a zaměstnanců | `cistopis/_ucinnost.md` (přechodná ustanovení novely) |
-| Úřední text novely | `zdroje/senat/tisky/272-0-navrh-zakona.md` |
+| Které paragrafy se mění a od kdy | `REJSTRIK-ZMEN.md` |
+| Jak paragraf zní dnes a po novele | `zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md`, `zdroje/mmr/uplne-zneni-stavebniho-zakona.md` (MMR, změny vyznačené) |
+| Rozběhnutá řízení, přechod úřadů a zaměstnanců na stát | `zdroje/mmr/prechodna-ustanoveni.md` (přechodná ustanovení novely) |
+| Proč se paragraf mění | `zdroje/mmr/oduvodneni-kpn.md` (odůvodnění, část „K § …“) |
+| Jiné zákony, které novela mění | `zdroje/mmr/zmenovy-zakon-platna-zneni.md` |
+| Úřední text novely, účinnost bodů (Čl. LXXXV) | `zdroje/senat/tisky/272-0-navrh-zakona.md` |
 | Proč to zákonodárci chtěli, jaké padly argumenty | stenozáznamy v `zdroje/psp/stenozaznamy/` a `zdroje/senat/stenozaznamy/` |
 | Co říká ministerstvo, komory, svazy, média | `KATALOG.md` – jen krátký popis a odkaz, originál si přečtěte sami |
 
 ## Na co dát pozor
 
-- **Konsolidované znění je pracovní pomůcka**, ne úřední text. Závazné bude znění vyhlášené ve Sbírce zákonů.
+- **Úplné znění od MMR je pracovní text**, ne úřední znění. Úředním textem je do vyhlášení senátní tisk 272/0, pak znění ve Sbírce zákonů.
 - **AI se může mýlit** – i s dobrými podklady si někdy „domyslí“ odpověď. Proto chtějte zdroje.
 - **Názory nejsou zákon.** Stanoviska, články a projevy v parlamentu jsou pohledy konkrétních lidí; zákon říká jen to, co je v jeho textu.
 - **Stanoviska a metodiky čtěte v originálu.** Sbírka k nim má jen krátký popis a odkaz; AI z popisu nezná podrobnosti.

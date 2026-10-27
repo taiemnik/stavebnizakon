@@ -2,11 +2,11 @@
 
 **Web:** https://taiemnik.github.io/stavebnizakon/
 
-Veřejná sbírka zdrojů k velké novele stavebního zákona (sněmovní tisk 67, senátní tisk 272). Úřední dokumenty – zákon, sněmovní a senátní tisky, pozměňovací návrhy, stenozáznamy rozprav, hlasování a usnesení – jsou tu zkopírované i převedené do textu. K tomu pracovní konsolidované znění zákonů po novele a rozcestník dalších zdrojů (web a podcast Ministerstva pro místní rozvoj, stanoviska institucí, články): u nich je jen krátký popis a odkaz na originál.
+Veřejná sbírka zdrojů k velké novele stavebního zákona (sněmovní tisk 67, senátní tisk 272). Úřední dokumenty – zákon, sněmovní a senátní tisky, pozměňovací návrhy, stenozáznamy rozprav, hlasování a usnesení – jsou tu zkopírované i převedené do textu. K tomu úplné znění zákonů po novele s vyznačením změn a odůvodnění od Ministerstva pro místní rozvoj (pracovní texty z nsz.gov.cz) a rozcestník dalších zdrojů (web a podcast Ministerstva pro místní rozvoj, stanoviska institucí, články): u nich je jen krátký popis a odkaz na originál.
 
 Cíl: aby se v novele mohl zorientovat každý – vlastník pozemku, stavebník, soused stavby, obec, úředník – a aby si celé repo mohl dát svému AI asistentovi a ptát se ho, co je nového a jak se ho změna týká. Návod: [AI-NAVOD.md](AI-NAVOD.md). Novinky: [CO-JE-NOVEHO.md](CO-JE-NOVEHO.md).
 
-> Iniciativa tajemníka Městského úřadu Kopřivnice pro kolegy z úřadů i pro veřejnost – není to oficiální stránka státu ani metodika ministerstva. Konsolidované znění je strojově sestavená pracovní pomůcka; závazné je jen znění vyhlášené ve Sbírce zákonů. Popisy zdrojů jsou stručné a neutrální – názor si udělejte z originálu. Za odpovědi vašeho AI asistenta nikdo neručí; u konkrétní stavby se obraťte na stavební úřad.
+> Iniciativa tajemníka Městského úřadu Kopřivnice pro kolegy z úřadů i pro veřejnost – není to oficiální stránka státu ani metodika ministerstva. Úplné znění po novele je pracovní text MMR bez legislativní korektury; úředním textem je do vyhlášení ve Sbírce zákonů senátní tisk 272/0. Popisy zdrojů jsou stručné a neutrální – názor si udělejte z originálu. Za odpovědi vašeho AI asistenta nikdo neručí; u konkrétní stavby se obraťte na stavební úřad.
 
 ## Kde je zákon teď
 
@@ -29,10 +29,10 @@ Cíl: aby se v novele mohl zorientovat každý – vlastník pozemku, stavebník
 | Cesta | Obsah |
 |---|---|
 | `CO-JE-NOVEHO.md` | Stav procesu, nejbližší termín a co ve sbírce nově přibylo |
+| `REJSTRIK-ZMEN.md` | Které paragrafy a přílohy stavebního zákona novela mění, vkládá nebo ruší a od kdy |
 | `index.html` | Hlavní stránka: medailonky všech zdrojů s odkazy |
-| `cistopis.html` | Prohlížeč konsolidovaného znění (hledání, osnova, filtr účinnosti) |
-| `cistopis/` | Konsolidovaná znění – jeden soubor na zákon, `283-2021.md` = stavební zákon; `_ucinnost.md` = účinnost a přechodná ustanovení novely |
-| `cistopis/info/` | Rejstřík změněných paragrafů, výtah jen změn, znění před novelou, jak znění vzniklo, validace |
+| `zdroje/mmr/` | Ministerstvo pro místní rozvoj (pracovní verze): úplné znění stavebního zákona po novele s vyznačením změn, platná znění dalších dotčených zákonů, přechodná ustanovení, odůvodnění komplexního pozměňovacího návrhu |
+| `zdroje/esbirka/` | Stavební zákon v dnešním znění (e-Sbírka k 11. 6. 2026) |
 | `zdroje/psp/` | Poslanecká sněmovna: tisky 67/0–67/15, pozměňovací návrhy, stenozáznamy, hlasování, usnesení |
 | `zdroje/senat/` | Senát: tisky 272/0–272/4, stenozáznam, hlasování, usnesení |
 | `zdroje/souvisejici/` | Související předpisy (státní zaměstnanci, vnitřní správa, sítě elektronických komunikací) |
@@ -45,12 +45,12 @@ Ke každému PDF nebo DOCX je vedle soubor `.md` se stejným názvem: automatick
 
 ## Zdroje a autorská práva
 
-- **Kopie** jsou jen úřední díla podle § 3 písm. a) autorského zákona (právní předpisy, návrhy právních předpisů, sněmovní a senátní publikace), staženo z psp.cz a senat.cz.
-- **Neúřední zdroje** (weby a metodiky ministerstev, stanoviska, články, podcasty) se nekopírují. U každého je vlastní krátký popis a odkaz na originál.
-- Konsolidované znění, popisy zdrojů a ostatní vlastní texty: Josef Procházka, tajemník Městského úřadu Kopřivnice, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.cs) (plné znění v souboru [LICENSE](LICENSE)) – můžete je volně používat s uvedením zdroje. Úřední díla licenci nepodléhají.
+- **Kopie** jsou jen úřední díla podle § 3 písm. a) autorského zákona (právní předpisy, návrhy právních předpisů a přípravná úřední dokumentace, sněmovní a senátní publikace), staženo z psp.cz, senat.cz, e-Sbírky a nsz.gov.cz (Ministerstvo pro místní rozvoj: znění zákona po novele, přechodná ustanovení, odůvodnění).
+- **Neúřední zdroje** (weby, metodiky a prezentace ministerstev, stanoviska, články, podcasty) se nekopírují. U každého je vlastní krátký popis a odkaz na originál.
+- Popisy zdrojů, rejstřík změn a ostatní vlastní texty: Josef Procházka, tajemník Městského úřadu Kopřivnice, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.cs) (plné znění v souboru [LICENSE](LICENSE)) – můžete je volně používat s uvedením zdroje. Úřední díla licenci nepodléhají.
 
 ## Chyby a doplnění
 
 Našli jste chybu nebo chybí důležitý veřejný zdroj? Napište přes [Issues](https://github.com/taiemnik/stavebnizakon/issues).
 
-*Aktualizováno: 22. 10. 2026*
+*Aktualizováno: 27. 10. 2026*
