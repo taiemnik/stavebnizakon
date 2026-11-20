@@ -1,6 +1,6 @@
 # Katalog zdrojů — Novela stavebního zákona 2026 — sběrna zdrojů
 
-Stav k 27. 10. 2026. Web: https://taiemnik.github.io/stavebnizakon/ · Repo: https://github.com/taiemnik/stavebnizakon
+Stav k 20. 11. 2026. Web: https://taiemnik.github.io/stavebnizakon/ · Repo: https://github.com/taiemnik/stavebnizakon
 
 Úřední dokumenty jsou v repozitáři jako kopie (PDF/DOCX) a text (.md). U ostatních zdrojů je jen popis a odkaz na originál.
 
@@ -16,19 +16,30 @@ Stav k 27. 10. 2026. Web: https://taiemnik.github.io/stavebnizakon/ · Repo: htt
 - **9. 9. 2026 – Sněmovna setrvala:** Veto přehlasováno: 105 pro, 52 proti, potřeba 101. Přibylo 263 stran dokumentů, celkem od předložení 4 628 stran.
 - **17. 9. 2026 – Podpis prezidenta:** Prezident zákon podepsal.
 - **19. 10. 2026 – Odesláno do Sbírky:** Zákon odeslán k vyhlášení ve Sbírce zákonů.
-- **1. den měsíce po vyhlášení – První vlna účinnosti:** Část ustanovení podle Čl. LXXXV písm. a), mimo jiné všechna přechodná ustanovení (Čl. II).
+- **18. 11. 2026 – Vyhlášení ve Sbírce:** Vyhlášeno jako zákon č. 215/2026 Sb. (zákon ze dne 9. září 2026). Přibylo 213 stran dokumentů, celkem od předložení 4 841 stran.
+- **1. 12. 2026 – První vlna účinnosti:** Část ustanovení podle Čl. LXXXV písm. a), mimo jiné všechna přechodná ustanovení (Čl. II).
 - **1. 1. 2027 – Hlavní účinnost:** Novela platí obecně; vzniká Úřad rozvoje území České republiky (Čl. II bod 1).
 - **1. 1. 2028 – Přechod na stát:** Obecní a krajské stavební úřady zanikají 31. 12. 2027; jejich působnost i zaměstnanci přecházejí na úřady rozvoje území krajů (přechodná ustanovení, Čl. II body 9, 10 a 14). Ruší se zákon o JES.
 
 ## Znění zákona
 
-Úplné znění po novele s vyznačením změn, platná znění dalších dotčených zákonů, přechodná ustanovení a odůvodnění – pracovní texty Ministerstva pro místní rozvoj (kopie z nsz.gov.cz). K tomu dnešní znění z e-Sbírky a rejstřík změn. Úředním textem je do vyhlášení senátní tisk 272/0.
+Úplné znění po novele s vyznačením změn, platná znění dalších dotčených zákonů, přechodná ustanovení a odůvodnění – pracovní texty Ministerstva pro místní rozvoj (kopie z nsz.gov.cz). K tomu vyhlášený zákon č. 215/2026 Sb. (úřední text novely), dnešní znění z e-Sbírky a rejstřík změn.
+
+### Zákon č. 215/2026 Sb. — novela stavebního zákona ve Sbírce zákonů
+
+*zákon ve Sbírce · Sbírka zákonů a mezinárodních smluv (Ministerstvo vnitra) · 18. 11. 2026*
+
+Úřední, právně závazné znění novely, jak vyšlo ve Sbírce zákonů 18. 11. 2026 (zákon ze dne 9. září 2026, 212 stran). Je psané jako novelizační body ke stavebnímu zákonu a desítkám dalších zákonů, ne jako úplné znění. Účinnost určuje Čl. LXXXV: hlavní část od 1. 1. 2027, vyjmenované body včetně přechodných ustanovení (Čl. II) od 1. 12. 2026 a několik bodů od 1. 1. 2028. Strukturované znění v e-Sbírce teprve vzniká; souvislý text je v úplném znění od MMR níže.
+
+- Originál: https://e-sbirka.gov.cz/sb/2026/215
+- PDF: https://taiemnik.github.io/stavebnizakon/zdroje/sbirka/215-2026-Sb.pdf
+- text: https://taiemnik.github.io/stavebnizakon/zdroje/sbirka/215-2026-Sb.md
 
 ### Stavební zákon po novele — úplné znění s vyznačením změn (MMR)
 
 *úplné znění · Ministerstvo pro místní rozvoj, pracovní verze · 10. 8. 2026*
 
-Zákon č. 283/2021 Sb. tak, jak bude znít po novele: dnešní text s vyznačenými změnami (nový text tučně, zrušený přeškrtnutý), včetně příloh – drobné a jednoduché stavby, náležitosti územních plánů. Ministerstvo pro místní rozvoj ho vydalo jako pracovní text bez legislativní a jazykové korektury; úředním textem je do vyhlášení ve Sbírce zákonů senátní tisk 272/0. Na webu MMR je i interaktivní verze, která umí ukázat dnešní znění, nové znění nebo obojí.
+Zákon č. 283/2021 Sb. tak, jak bude znít po novele: dnešní text s vyznačenými změnami (nový text tučně, zrušený přeškrtnutý), včetně příloh – drobné a jednoduché stavby, náležitosti územních plánů. Ministerstvo pro místní rozvoj ho vydalo jako pracovní text bez legislativní a jazykové korektury; úředním textem je zákon č. 215/2026 Sb. ve Sbírce zákonů. Na webu MMR je i interaktivní verze, která umí ukázat dnešní znění, nové znění nebo obojí.
 
 - Téma přípravy úřadu: Věcná rozhodovací praxe
 - Originál: https://nsz.gov.cz/legislativa/uplne-zneni-zakona/
@@ -50,7 +61,7 @@ Ustanovení 54 dalších zákonů, do kterých novela zasahuje – od zákona o 
 
 *přechodná ustanovení · Ministerstvo pro místní rozvoj, pracovní verze · 14. 9. 2026*
 
-Čl. II novely – přechodná ustanovení ke stavebnímu zákonu: vznik Úřadu rozvoje území k 1. 1. 2027, úřadů rozvoje území krajů a územních pracovišť k 1. 1. 2028, zánik obecních a krajských stavebních úřadů k 31. 12. 2027, přechod zaměstnanců a spisů a dokončení rozběhnutých řízení. Nejsou součástí textu stavebního zákona, ale samotné novely. Kdy nabývají účinnosti jednotlivé body novely (Čl. LXXXV), je v senátním tisku 272/0.
+Čl. II novely – přechodná ustanovení ke stavebnímu zákonu: vznik Úřadu rozvoje území k 1. 1. 2027, úřadů rozvoje území krajů a územních pracovišť k 1. 1. 2028, zánik obecních a krajských stavebních úřadů k 31. 12. 2027, přechod zaměstnanců a spisů a dokončení rozběhnutých řízení. Nejsou součástí textu stavebního zákona, ale samotné novely. Kdy nabývají účinnosti jednotlivé body novely (Čl. LXXXV), je v zákoně č. 215/2026 Sb. – přechodná ustanovení platí od 1. 12. 2026.
 
 - Téma přípravy úřadu: Věcná rozhodovací praxe, Personální, Územní plánování
 - Originál: https://nsz.gov.cz/legislativa/prechodna-ustanoveni/
@@ -80,7 +91,7 @@ Znění zákona č. 283/2021 Sb., jak platí dnes, převzaté z e-Sbírky ke dni
 
 *rejstřík · pomůcka, sestavil Josef Procházka · 27. 10. 2026*
 
-Seznam paragrafů a příloh stavebního zákona, které novela mění, nově vkládá nebo ruší – po částech a hlavách, s nadpisem, druhem změny a účinností. Strojově sestavený z úplného znění MMR, účinnost podle Čl. LXXXV senátního tisku 272/0. Slouží k rychlé orientaci v tom, co je nového, a jako mapa pro AI asistenty. Nic nehodnotí.
+Seznam paragrafů a příloh stavebního zákona, které novela mění, nově vkládá nebo ruší – po částech a hlavách, s nadpisem, druhem změny a účinností. Strojově sestavený z úplného znění MMR, účinnost podle Čl. LXXXV zákona č. 215/2026 Sb. (první vlna 1. 12. 2026). Slouží k rychlé orientaci v tom, co je nového, a jako mapa pro AI asistenty. Nic nehodnotí.
 
 - Rejstřík změn (text): https://taiemnik.github.io/stavebnizakon/REJSTRIK-ZMEN.md
 
@@ -443,7 +454,7 @@ Znění postoupené Senátu, usnesení výborů, rozprava a hlasování 20. 8. 2
 
 *senátní tisk · Senát · 23. 7. 2026*
 
-Znění zákona, jak ho Sněmovna schválila a 23. 7. 2026 postoupila Senátu (259 stran). Je zapsané jako novelizační pokyny („v § … se slova … nahrazují …“), ne jako úplné znění; souvislý text je v úplném znění od MMR výše. Do vyhlášení ve Sbírce je to referenční úřední text novely; obsahuje i Čl. LXXXV (kdy nabývají účinnosti jednotlivé body).
+Znění zákona, jak ho Sněmovna schválila a 23. 7. 2026 postoupila Senátu (259 stran). Je zapsané jako novelizační pokyny („v § … se slova … nahrazují …“), ne jako úplné znění; souvislý text je v úplném znění od MMR výše. Do vyhlášení byl referenčním úředním textem novely; od 18. 11. 2026 je jím zákon č. 215/2026 Sb. (Čl. LXXXV o účinnosti je v obou shodný).
 
 - Originál: https://www.senat.cz/xqw/webdav/pssenat/original/120818/101499
 - PDF: https://taiemnik.github.io/stavebnizakon/zdroje/senat/tisky/272-0-navrh-zakona.pdf
@@ -1115,6 +1126,14 @@ Předsednictvo sdružení tajemníků uznává cíl urychlit stavební řízení
 ## Články a odborné texty
 
 Zpravodajství, vysvětlující a odborné články. Jen popis a odkaz na originál.
+
+### Hlídač zákonů: sněmovní tisk 67 (novela stavebního zákona)
+
+*nástroj · Hlídač zákonů (cosepece.cz) · 20. 11. 2026*
+
+Nezávislý web, který sleduje sněmovní tisky a hlásí, co se u nich změnilo: fáze projednávání, nové pozměňovací návrhy, příznaky jako „nával pozměňovacích návrhů“ a strojové skóre rizikovosti. U tisku 67 eviduje 152 pozměňovacích návrhů. Hodí se jako hlídací pes pro další novely stavebního zákona; skóre a automatické rozbory jsou odhad nástroje, ne výklad zákona.
+
+- Originál: https://cosepece.cz/tisk.php?ct=67
 
 ### Stavební zákon po velké novele: Klíčové změny a dopady do praxe
 

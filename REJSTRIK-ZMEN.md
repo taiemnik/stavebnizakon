@@ -2,7 +2,7 @@
 
 Strojově sestavený seznam paragrafů a příloh zákona č. 283/2021 Sb., které novela (senátní tisk 272/0) mění, nově vkládá nebo ruší, podle úplného znění od Ministerstva pro místní rozvoj. Slouží k rychlé odpovědi na otázku „co je nového“ a k nalezení místa v textu; nic nehodnotí. Celý text: `zdroje/mmr/uplne-zneni-stavebniho-zakona.md` (po novele, změny vyznačené) a `zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md` (dnešní znění).
 
-- **Účinnost:** podle Čl. LXXXV senátního tisku 272/0 – obecně 1. 1. 2027; část bodů prvním dnem měsíce po vyhlášení ve Sbírce; část až 1. 1. 2028.
+- **Účinnost:** podle Čl. LXXXV zákona č. 215/2026 Sb. (shodný se senátním tiskem 272/0) – obecně 1. 1. 2027; vyjmenované body od 1. 12. 2026 (první den měsíce po vyhlášení 18. 11. 2026); část až 1. 1. 2028.
 - **Přechodná ustanovení** (rozběhnutá řízení, přechod úřadů a zaměstnanců na stát) nejsou součástí stavebního zákona, ale samotné novely (změnového zákona, Čl. II) – viz `zdroje/mmr/prechodna-ustanoveni.md`.
 - **Bodů novely:** kolik novelizačních bodů senátního tisku 272/0 (Čl. I) se paragrafu týká.
 

@@ -6,7 +6,7 @@ Veřejná sbírka zdrojů k velké novele stavebního zákona (sněmovní tisk 6
 
 Cíl: aby se v novele mohl zorientovat každý – vlastník pozemku, stavebník, soused stavby, obec, úředník – a aby si celé repo mohl dát svému AI asistentovi a ptát se ho, co je nového a jak se ho změna týká. Návod: [AI-NAVOD.md](AI-NAVOD.md). Novinky: [CO-JE-NOVEHO.md](CO-JE-NOVEHO.md).
 
-> Iniciativa tajemníka Městského úřadu Kopřivnice pro kolegy z úřadů i pro veřejnost – není to oficiální stránka státu ani metodika ministerstva. Úplné znění po novele je pracovní text MMR bez legislativní korektury; úředním textem je do vyhlášení ve Sbírce zákonů senátní tisk 272/0. Popisy zdrojů jsou stručné a neutrální – názor si udělejte z originálu. Za odpovědi vašeho AI asistenta nikdo neručí; u konkrétní stavby se obraťte na stavební úřad.
+> Iniciativa tajemníka Městského úřadu Kopřivnice pro kolegy z úřadů i pro veřejnost – není to oficiální stránka státu ani metodika ministerstva. Úplné znění po novele je pracovní text MMR bez legislativní korektury; úředním textem novely je zákon č. 215/2026 Sb. vyhlášený ve Sbírce zákonů 18. 11. 2026. Popisy zdrojů jsou stručné a neutrální – názor si udělejte z originálu. Za odpovědi vašeho AI asistenta nikdo neručí; u konkrétní stavby se obraťte na stavební úřad.
 
 ## Kde je zákon teď
 
@@ -20,7 +20,8 @@ Cíl: aby se v novele mohl zorientovat každý – vlastník pozemku, stavebník
 - **9. 9. 2026 – Sněmovna setrvala:** Veto přehlasováno: 105 pro, 52 proti, potřeba 101. Přibylo 263 stran dokumentů, celkem od předložení 4 628 stran.
 - **17. 9. 2026 – Podpis prezidenta:** Prezident zákon podepsal.
 - **19. 10. 2026 – Odesláno do Sbírky:** Zákon odeslán k vyhlášení ve Sbírce zákonů.
-- **1. den měsíce po vyhlášení – První vlna účinnosti:** Část ustanovení podle Čl. LXXXV písm. a), mimo jiné všechna přechodná ustanovení (Čl. II).
+- **18. 11. 2026 – Vyhlášení ve Sbírce:** Vyhlášeno jako zákon č. 215/2026 Sb. (zákon ze dne 9. září 2026). Přibylo 213 stran dokumentů, celkem od předložení 4 841 stran.
+- **1. 12. 2026 – První vlna účinnosti:** Část ustanovení podle Čl. LXXXV písm. a), mimo jiné všechna přechodná ustanovení (Čl. II).
 - **1. 1. 2027 – Hlavní účinnost:** Novela platí obecně; vzniká Úřad rozvoje území České republiky (Čl. II bod 1).
 - **1. 1. 2028 – Přechod na stát:** Obecní a krajské stavební úřady zanikají 31. 12. 2027; jejich působnost i zaměstnanci přecházejí na úřady rozvoje území krajů (přechodná ustanovení, Čl. II body 9, 10 a 14). Ruší se zákon o JES.
 
@@ -32,6 +33,7 @@ Cíl: aby se v novele mohl zorientovat každý – vlastník pozemku, stavebník
 | `REJSTRIK-ZMEN.md` | Které paragrafy a přílohy stavebního zákona novela mění, vkládá nebo ruší a od kdy |
 | `index.html` | Hlavní stránka: medailonky všech zdrojů s odkazy |
 | `zdroje/mmr/` | Ministerstvo pro místní rozvoj (pracovní verze): úplné znění stavebního zákona po novele s vyznačením změn, platná znění dalších dotčených zákonů, přechodná ustanovení, odůvodnění komplexního pozměňovacího návrhu |
+| `zdroje/sbirka/` | Zákon č. 215/2026 Sb. – úřední text novely ze Sbírky zákonů (PDF a text), vyhlášen 18. 11. 2026 |
 | `zdroje/esbirka/` | Stavební zákon v dnešním znění (e-Sbírka k 11. 6. 2026) |
 | `zdroje/psp/` | Poslanecká sněmovna: tisky 67/0–67/15, pozměňovací návrhy, stenozáznamy, hlasování, usnesení |
 | `zdroje/senat/` | Senát: tisky 272/0–272/4, stenozáznam, hlasování, usnesení |
@@ -53,4 +55,4 @@ Ke každému PDF nebo DOCX je vedle soubor `.md` se stejným názvem: automatick
 
 Našli jste chybu nebo chybí důležitý veřejný zdroj? Napište přes [Issues](https://github.com/taiemnik/stavebnizakon/issues).
 
-*Aktualizováno: 27. 10. 2026*
+*Aktualizováno: 20. 11. 2026*

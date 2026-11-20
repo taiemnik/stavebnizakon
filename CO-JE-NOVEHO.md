@@ -1,11 +1,11 @@
 # Co je nového — Novela stavebního zákona 2026 — sběrna zdrojů
 
-Stav k 27. 10. 2026. Web: https://taiemnik.github.io/stavebnizakon/
+Stav k 20. 11. 2026. Web: https://taiemnik.github.io/stavebnizakon/
 
 ## Kde je zákon teď
 
-- **Poslední krok – 19. 10. 2026, Odesláno do Sbírky:** Zákon odeslán k vyhlášení ve Sbírce zákonů.
-- **Čeká – 1. den měsíce po vyhlášení, První vlna účinnosti:** Část ustanovení podle Čl. LXXXV písm. a), mimo jiné všechna přechodná ustanovení (Čl. II).
+- **Poslední krok – 18. 11. 2026, Vyhlášení ve Sbírce:** Vyhlášeno jako zákon č. 215/2026 Sb. (zákon ze dne 9. září 2026).
+- **Čeká – 1. 12. 2026, První vlna účinnosti:** Část ustanovení podle Čl. LXXXV písm. a), mimo jiné všechna přechodná ustanovení (Čl. II).
 - **Čeká – 1. 1. 2027, Hlavní účinnost:** Novela platí obecně; vzniká Úřad rozvoje území České republiky (Čl. II bod 1).
 - **Čeká – 1. 1. 2028, Přechod na stát:** Obecní a krajské stavební úřady zanikají 31. 12. 2027; jejich působnost i zaměstnanci přecházejí na úřady rozvoje území krajů (přechodná ustanovení, Čl. II body 9, 10 a 14). Ruší se zákon o JES.
 
@@ -23,6 +23,7 @@ Celá časová osa s počty stran dokumentů je v README.md a na webu.
 
 Podle data vydání, nejnovější nahoře. U úředních dokumentů je odkaz na text ve sbírce, u ostatních na originál – sbírka k nim má jen krátký popis.
 
+- **20. 11. 2026** · nástroj · Hlídač zákonů (cosepece.cz): [Hlídač zákonů: sněmovní tisk 67 (novela stavebního zákona)](https://cosepece.cz/tisk.php?ct=67) – Nezávislý web, který sleduje sněmovní tisky a hlásí, co se u nich změnilo: fáze projednávání, nové pozměňovací návrhy, příznaky jako „nával pozměňovacích návrhů“ a strojové skóre rizikovosti.
 - **19. 10. 2026** · průběh projednávání · Poslanecká sněmovna: [Sněmovní tisk 67 — průběh projednávání na psp.cz](https://www.psp.cz/sqw/historie.sqw?o=10&t=67) – Úřední přehled všech kroků legislativního procesu: předložení, čtení, výbory, Senát, přehlasování veta, prezident a Sbírka.
 - **19. 10. 2026** · senátní tisk · Senát: [Senátní tisk 297 — sítě elektronických komunikací (souhlas vlastníka pozemku)](https://taiemnik.github.io/stavebnizakon/zdroje/souvisejici/senat-297-site-elektronickych-komunikaci.md) – Zákony související s rychlejším budováním vysokorychlostních sítí (navazuje na sněmovní tisk 56).
 - **18. 10. 2026** · odborný · TZB-info: [Stavební zákon po velké novele: Klíčové změny a dopady do praxe](https://stavba.tzb-info.cz/stavebni-pravo-stavebni-rizeni-a-stavebni-zakony/30477-stavebni-zakon-po-velke-novele-klicove-zmeny-a-dopady-do-praxe) – Zpráva z odborného semináře VIDA conference (8.
@@ -42,6 +43,5 @@ Podle data vydání, nejnovější nahoře. U úředních dokumentů je odkaz na
 - **22. 9. 2026** · newsletter · Ministerstvo pro místní rozvoj: [Newsletter č. 6: Podpis prezidenta, školení a metodika](https://nsz.gov.cz/sekce-pro-uredniky/implementace/newsletter/cislo-6-podpis-prezidenta-skoleni-a-metodika/) – Šesté číslo newsletteru MMR pro tajemníky a vedoucí stavebních úřadů.
 - **21. 9. 2026** · web · Česká komora autorizovaných inženýrů a techniků činných ve výstavbě (ČKAIT): [Rekodifikace stavebního práva – Nový stavební zákon a jeho novely](https://www.ckait.cz/rekodifikace-stavebniho-prava-novy-stavebni-zakon-a-jeho-novely) – Rozcestník ČKAIT s dokumenty komory z celého projednávání: pozměňovací návrh ke komplexnímu pozměňovacímu návrhu, vyhodnocení připomínek z 28.
 - **21. 9. 2026** · vysvětlující · Unie malých a středních podniků ČR: [Prezident podepsal velkou novelu stavebního zákona. Jedno razítko u haly nebo dílny přijde až v roce 2028](https://www.sme-union.cz/prezident-podepsal-velkou-novelu-stavebniho-zakona-jedno-razitko-u-haly-nebo-dilny-prijde-az-v-roce-2028/) – Vysvětlující text podnikatelského svazu pro menší firmy: co platí v roce 2027 a co až od roku 2028, kdy začne sloučené povolení u běžných hal, dílen a provozoven.
-- **21. 9. 2026** · odborný · AQE academy: [Novela stavebního zákona 2026 je podepsaná. Co teď čeká úředníky stavebních úřadů?](https://www.aqeacademy.cz/novela-stavebniho-zakona-2026-je-podepsana-co-ted-ceka-uredniky-stavebnich-uradu/) – Text lektora vzdělávací firmy pro úředníky stavebních úřadů: úřady rozvoje území, jedno řízení a jedno razítko, fikce povolení a omezení odvolání; upozorňuje na nejistotu v přechodném období.
 
 Všechny zdroje s popisy: KATALOG.md. Pokyn a postup pro AI: AI-NAVOD.md.
