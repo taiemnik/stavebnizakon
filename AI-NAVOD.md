@@ -83,7 +83,7 @@ Na konci se AI vždy zeptejte: **„Z jakých souborů a paragrafů jsi vycháze
 | Jak paragraf zní dnes a po novele | `zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md`, `zdroje/mmr/uplne-zneni-stavebniho-zakona.md` (MMR, změny vyznačené) |
 | Rozběhnutá řízení, přechod úřadů a zaměstnanců na stát | `zdroje/mmr/prechodna-ustanoveni.md` (přechodná ustanovení novely) |
 | Proč se paragraf mění | `zdroje/mmr/oduvodneni-kpn.md` (odůvodnění, část „K § …“) |
-| Jiné zákony, které novela mění | `zdroje/mmr/zmenovy-zakon-platna-zneni.md` |
+| Jiné zákony, které novela mění | `zdroje/esbirka/zakony/` (úřední znění z e-Sbírky, zrušené `<del>`, nové `<ins>`, s datem účinnosti; jen na webu a v repozitáři, ne v balíku), `zdroje/mmr/zmenovy-zakon-platna-zneni.md` (MMR, pracovní verze) |
 | Úřední text novely, účinnost bodů (Čl. LXXXV) | `zdroje/sbirka/215-2026-Sb.md` (zákon č. 215/2026 Sb.; před vyhlášením `zdroje/senat/tisky/272-0-navrh-zakona.md`) |
 | Proč to zákonodárci chtěli, jaké padly argumenty | stenozáznamy v `zdroje/psp/stenozaznamy/` a `zdroje/senat/stenozaznamy/` |
 | Co říká ministerstvo, komory, svazy, média | `KATALOG.md` – jen krátký popis a odkaz, originál si přečtěte sami |

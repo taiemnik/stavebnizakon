@@ -32,10 +32,11 @@ Cíl: aby se v novele mohl zorientovat každý – vlastník pozemku, stavebník
 | `CO-JE-NOVEHO.md` | Stav procesu, nejbližší termín a co ve sbírce nově přibylo |
 | `REJSTRIK-ZMEN.md` | Které paragrafy a přílohy stavebního zákona novela mění, vkládá nebo ruší a od kdy |
 | `index.html` | Hlavní stránka: medailonky všech zdrojů s odkazy |
-| `zneni.html` | Čtení znění zákona: úplné znění po novele (MMR), další dotčené zákony, zákon č. 215/2026 Sb. a další texty s vyhledáváním, osnovou a u stavebního zákona účinností po paragrafech |
+| `zneni.html` | Čtení znění zákona: úplné znění po novele (MMR) a úřední znění všech dotčených zákonů z e-Sbírky, každé jako změny, nové znění nebo původní znění; zákon č. 215/2026 Sb. a další texty; vyhledávání, osnova, účinnost po paragrafech |
 | `zdroje/mmr/` | Ministerstvo pro místní rozvoj (pracovní verze): úplné znění stavebního zákona po novele s vyznačením změn, platná znění dalších dotčených zákonů, přechodná ustanovení, odůvodnění komplexního pozměňovacího návrhu |
 | `zdroje/sbirka/` | Zákon č. 215/2026 Sb. – úřední text novely ze Sbírky zákonů (PDF a text), vyhlášen 18. 11. 2026 |
 | `zdroje/esbirka/` | Stavební zákon v dnešním znění (e-Sbírka k 11. 6. 2026) |
+| `zdroje/esbirka/zakony/` | Úřední znění 57 zákonů dotčených zákonem č. 215/2026 Sb. z e-Sbírky: znění k 30. 11. 2026 porovnané s dalšími zněními, zrušený text `<del>`, nový `<ins>`, u každé změny datum účinnosti |
 | `zdroje/psp/` | Poslanecká sněmovna: tisky 67/0–67/15, pozměňovací návrhy, stenozáznamy, hlasování, usnesení |
 | `zdroje/senat/` | Senát: tisky 272/0–272/4, stenozáznam, hlasování, usnesení |
 | `zdroje/souvisejici/` | Související předpisy (státní zaměstnanci, vnitřní správa, sítě elektronických komunikací) |
