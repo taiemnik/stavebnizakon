@@ -32,6 +32,7 @@ Cíl: aby se v novele mohl zorientovat každý – vlastník pozemku, stavebník
 | `CO-JE-NOVEHO.md` | Stav procesu, nejbližší termín a co ve sbírce nově přibylo |
 | `REJSTRIK-ZMEN.md` | Které paragrafy a přílohy stavebního zákona novela mění, vkládá nebo ruší a od kdy |
 | `index.html` | Hlavní stránka: medailonky všech zdrojů s odkazy |
+| `zneni.html` | Čtení znění zákona: úplné znění po novele (MMR), další dotčené zákony, zákon č. 215/2026 Sb. a další texty s vyhledáváním, osnovou a u stavebního zákona účinností po paragrafech |
 | `zdroje/mmr/` | Ministerstvo pro místní rozvoj (pracovní verze): úplné znění stavebního zákona po novele s vyznačením změn, platná znění dalších dotčených zákonů, přechodná ustanovení, odůvodnění komplexního pozměňovacího návrhu |
 | `zdroje/sbirka/` | Zákon č. 215/2026 Sb. – úřední text novely ze Sbírky zákonů (PDF a text), vyhlášen 18. 11. 2026 |
 | `zdroje/esbirka/` | Stavební zákon v dnešním znění (e-Sbírka k 11. 6. 2026) |

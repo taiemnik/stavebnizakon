@@ -32,6 +32,7 @@ Stav k 20. 11. 2026. Web: https://taiemnik.github.io/stavebnizakon/ · Repo: htt
 Úřední, právně závazné znění novely, jak vyšlo ve Sbírce zákonů 18. 11. 2026 (zákon ze dne 9. září 2026, 212 stran). Je psané jako novelizační body ke stavebnímu zákonu a desítkám dalších zákonů, ne jako úplné znění. Účinnost určuje Čl. LXXXV: hlavní část od 1. 1. 2027, vyjmenované body včetně přechodných ustanovení (Čl. II) od 1. 12. 2026 a několik bodů od 1. 1. 2028. Strukturované znění v e-Sbírce teprve vzniká; souvislý text je v úplném znění od MMR níže.
 
 - Originál: https://e-sbirka.gov.cz/sb/2026/215
+- Číst s vyhledáváním: https://taiemnik.github.io/stavebnizakon/zneni.html#sb
 - PDF: https://taiemnik.github.io/stavebnizakon/zdroje/sbirka/215-2026-Sb.pdf
 - text: https://taiemnik.github.io/stavebnizakon/zdroje/sbirka/215-2026-Sb.md
 
@@ -43,6 +44,7 @@ Zákon č. 283/2021 Sb. tak, jak bude znít po novele: dnešní text s vyznačen
 
 - Téma přípravy úřadu: Věcná rozhodovací praxe
 - Originál: https://nsz.gov.cz/legislativa/uplne-zneni-zakona/
+- Číst s vyhledáváním a účinností: https://taiemnik.github.io/stavebnizakon/zneni.html#sz
 - PDF: https://taiemnik.github.io/stavebnizakon/zdroje/mmr/uplne-zneni-stavebniho-zakona.pdf
 - text: https://taiemnik.github.io/stavebnizakon/zdroje/mmr/uplne-zneni-stavebniho-zakona.md
 
@@ -54,6 +56,7 @@ Ustanovení 54 dalších zákonů, do kterých novela zasahuje – od zákona o 
 
 - Téma přípravy úřadu: Věcná rozhodovací praxe
 - Originál: https://nsz.gov.cz/legislativa/zmenovy-zakon/
+- Číst s vyhledáváním: https://taiemnik.github.io/stavebnizakon/zneni.html#zz
 - PDF: https://taiemnik.github.io/stavebnizakon/zdroje/mmr/zmenovy-zakon-platna-zneni.pdf
 - text: https://taiemnik.github.io/stavebnizakon/zdroje/mmr/zmenovy-zakon-platna-zneni.md
 

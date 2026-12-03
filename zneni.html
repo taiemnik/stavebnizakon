@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Znění stavebního zákona po novele — vyhledávání a účinnost</title>
+<meta name="description" content="Úplné znění stavebního zákona po novele 2026 (MMR) s vyhledáváním, zvýrazněním změn a účinností podle Čl. LXXXV zákona č. 215/2026 Sb.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;900&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" rel="stylesheet">
+<!-- Šablona: scripts/web/sablony/zneni.html, staví ji build_web.py (zneni_html). Staging ručně neupravovat. -->
+<script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
+<style>
+:root{--navy:#193A5F;--blue:#3EA3DC;--sky:#D4EDFC;--bg:#f5f8fb;--card:#fff;--text:#1a2533;--muted:#5a6b80;--border:#cdd8e3;
+--ff:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;--fs:'Source Serif 4',Georgia,serif;
+/* účinnost: B = 1. 12. 2026, A = 1. 1. 2027, C = 1. 1. 2028, N = bez určení (viz Čl. LXXXV) */
+--uc-B:#D64545;--uc-A:#E6A823;--uc-C:#2E9E4F;--uc-N:#8a99ab}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:var(--ff);color:var(--text);background:var(--bg);line-height:1.55;display:flex;flex-direction:column}
+a{color:#1b5f93}
+.topbar{position:sticky;top:0;z-index:100;background:var(--navy);color:#fff;display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding:10px 16px;box-shadow:0 2px 12px rgba(0,0,0,.15)}
+.topbar strong{font-size:16px;flex:1;min-width:150px}
+
+.menu{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.menu a{color:#fff;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.32);padding:7px 13px;border-radius:9px;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap;line-height:1.2}
+.menu a:hover,.menu a:focus-visible{background:rgba(255,255,255,.28);color:#fff}
+.menu a[aria-current]{background:#fff;color:#193A5F;border-color:#fff}
+.menu a.gh{background:transparent;border-color:transparent;font-weight:600;color:rgba(255,255,255,.78)}
+@media(max-width:760px){.menu{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:thin}}
+
+[hidden]{display:none!important}
+
+/* Rozvržení: dokumenty | text | osnova */
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr) 250px;flex:1;min-height:0}
+.sidebar,.toc-pane{background:var(--card);overflow:auto;padding:12px 0;display:flex;flex-direction:column;min-height:0}
+.sidebar{border-right:1px solid var(--border)}
+.toc-pane{border-left:1px solid var(--border)}
+.pane-head{display:flex;align-items:center;gap:8px;padding:4px 8px 4px 16px}
+.pane-head h2{flex:1;margin:0;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.drawer-close{display:none;border:0;background:transparent;color:var(--navy);font:inherit;font-size:24px;line-height:1;padding:2px 10px;cursor:pointer}
+.doc-btn{display:block;width:100%;text-align:left;border:0;border-left:3px solid transparent;background:transparent;padding:9px 14px 9px 16px;cursor:pointer;font:inherit;font-size:15px;font-weight:600;color:var(--text)}
+.doc-btn small{display:block;font-size:12.5px;font-weight:400;color:var(--muted);line-height:1.35;margin-top:2px}
+.doc-btn:hover{background:rgba(212,237,252,.45)}
+.doc-btn[aria-current]{background:var(--sky);border-left-color:var(--blue)}
+.side-note{margin:auto 16px 0;padding-top:14px;font-size:12.5px;color:var(--muted);line-height:1.45}
+.center{display:flex;flex-direction:column;min-width:0;min-height:0}
+.toolbar{flex-shrink:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:9px 16px;background:var(--card);border-bottom:1px solid var(--border)}
+.toolbar input[type=search]{padding:8px 10px;border:1px solid var(--border);border-radius:8px;font:inherit;font-size:15px;background:#fff;min-width:0}
+#q{flex:1 1 220px;max-width:380px}
+#par{width:96px}
+.toolbar button,.fab-row button{font:inherit;font-size:13.5px;font-weight:700;padding:7px 11px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--navy);cursor:pointer}
+.toolbar button:hover{background:var(--sky);border-color:var(--blue)}
+.toolbar button:disabled,.toolbar input:disabled{opacity:.45;cursor:default}
+.meta{font-size:12.5px;color:var(--muted);min-width:4.5em}
+.chk{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+.ucfil{gap:6px 14px;font-size:13px}
+.ucfil>b{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ucfil .sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.ucfil .sep{border-left:1px solid var(--border);padding-left:12px}
+.plati{font-size:11px;font-weight:700;color:#8a1f1f;background:rgba(214,69,69,.12);border-radius:999px;padding:0 6px}
+.main{overflow:auto;padding:20px 28px 110px;flex:1;min-height:0}
+.note{max-width:860px;margin:0 auto 14px;font-size:14px;color:var(--muted);border-left:4px solid #E6A823;background:#fff8e6;padding:9px 13px;border-radius:0 8px 8px 0}
+.note .souhrn{display:block;margin-top:4px;color:var(--text)}
+.empty{color:var(--muted);padding:48px 16px;text-align:center}
+
+/* Text zákona */
+.article{max-width:860px;margin:0 auto;font-family:var(--fs);font-size:18px;line-height:1.6}
+.article h1{font-family:var(--ff);font-size:clamp(22px,3.2vw,30px);font-weight:900;color:var(--navy);line-height:1.2;margin:0 0 10px}
+.article h2,.article h3,.article h4,.article h5{font-family:var(--ff);color:var(--navy);margin:28px 0 10px;scroll-margin-top:12px;line-height:1.3}
+.article h2{font-size:22px;border-bottom:3px solid var(--navy);padding-bottom:4px}
+.article h3{font-size:20px}
+.article h4{font-size:19px;border-bottom:2px solid var(--sky);padding-bottom:4px}
+.article h5{font-size:17px}
+.article p{margin:0 0 10px}
+.article ol,.article ul{margin:0 0 10px;padding-left:1.6em}
+.article table{border-collapse:collapse;font-family:var(--ff);font-size:14.5px;margin:10px 0 16px;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid var(--border);padding:5px 8px;vertical-align:top;text-align:left}
+.article hr{border:0;border-top:1px solid var(--border);margin:22px 0}
+.doc-head{font-family:var(--ff);font-size:14.5px;color:var(--muted);margin-bottom:8px}
+.doc-head ul{list-style:none;padding:0;margin:0}
+.doc-head strong{color:var(--text)}
+.doc-head a{word-break:break-all}
+.doc-body del,.doc-body s{background:#fde8e8;color:#7a1f1f;text-decoration:line-through;padding:0 2px}
+.doc-body strong{background:#e7f6ea;color:#1a4a22;font-weight:700;padding:0 2px}
+/* tučný mezititulek je u MMR formát, ne nový text (stejné pravidlo jako rejstřík změn) */
+.doc-body p.mezititulek{font-family:var(--ff);margin-top:18px}
+.doc-body p.mezititulek strong{background:none;color:var(--navy)}
+.doc-body sup.fn{font-family:var(--ff);font-size:.7em;line-height:0;color:var(--navy)}
+.hide-del del,.hide-del s,.hide-del .jen-del{display:none}
+mark.hit{background:#ffe566;color:inherit;padding:0 1px;border-radius:2px}
+mark.hit.on{background:#ff9f1a;outline:2px solid #e07a00}
+.flash{outline:3px solid var(--blue);outline-offset:4px}
+
+/* Účinnost: pruh u levého okraje (červená a zelená v textu patří škrtům a novému textu) */
+.doc-body .uc{border-left:5px solid var(--uc-N);padding-left:12px;margin-left:-17px}
+.doc-body .uc-B{border-left-color:var(--uc-B)}
+.doc-body .uc-A{border-left-color:var(--uc-A)}
+.doc-body .uc-C{border-left-color:var(--uc-C)}
+.doc-body .uc-mix{border-left-style:double;border-left-width:6px}
+.doc-body h3.uc,.doc-body h4.uc{border-left-width:5px}
+.uc-skryt{display:none!important}
+.badge{display:inline-block;font-family:var(--ff);font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;margin-left:8px;vertical-align:middle;white-space:nowrap;border:1px solid}
+.badge.b-B{background:rgba(214,69,69,.13);color:#8a1f1f;border-color:rgba(214,69,69,.45)}
+.badge.b-A{background:rgba(230,168,35,.17);color:#6f4e00;border-color:rgba(230,168,35,.55)}
+.badge.b-C{background:rgba(46,158,79,.15);color:#14532d;border-color:rgba(46,158,79,.45)}
+.badge.b-N{background:#eef2f7;color:var(--muted);border-color:var(--border)}
+
+/* Osnova */
+#toc{flex:1;overflow:auto;padding:0 6px 24px 0}
+.toc-link{display:block;width:100%;text-align:left;border:0;border-left:2px solid transparent;background:transparent;padding:4px 10px 4px 14px;cursor:pointer;font:inherit;font-size:13px;line-height:1.35;color:var(--muted)}
+.toc-link:hover{color:var(--navy);background:rgba(212,237,252,.4)}
+.toc-link.on{color:var(--navy);font-weight:700;border-left-color:var(--blue);background:var(--sky)}
+/* r = úroveň v členění zákona (funkce uroven): 1–2 část, 3 hlava, 4–5 díl a oddíl, 6 paragraf */
+.toc-link.r1,.toc-link.r2{color:var(--navy);font-weight:700;margin-top:6px}
+.toc-link.r3{color:var(--navy);font-weight:600;padding-left:18px}
+.toc-link.r4,.toc-link.r5{padding-left:22px;font-style:italic}
+.toc-link.r6,.toc-link.r7{padding-left:26px}
+.toc-link.del{text-decoration:line-through;opacity:.7}
+.toc-link i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:5px;vertical-align:middle}
+.toc-empty{padding:8px 16px;font-size:13px;color:var(--muted)}
+.scrim{display:none;position:fixed;inset:0;background:rgba(25,58,95,.35);z-index:90;border:0;padding:0}
+.scrim.on{display:block}
+.fab-row{display:none;gap:8px;position:fixed;bottom:16px;right:16px;z-index:80}
+.fab-row button{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:0 4px 16px rgba(25,58,95,.25);font-size:14px;padding:9px 14px}
+
+/* Tablet: osnova jako vysouvací panel; mobil: i dokumenty */
+@media(max-width:1180px){
+  .layout{grid-template-columns:230px minmax(0,1fr)}
+  .fab-row{display:flex}
+  .toc-pane{position:fixed;top:0;right:0;bottom:0;width:min(330px,88vw);z-index:95;box-shadow:-8px 0 28px rgba(25,58,95,.2);transform:translateX(105%);transition:transform .2s ease}
+  .toc-pane.open{transform:none}
+  .toc-pane .drawer-close{display:block}
+}
+@media(max-width:760px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .sidebar{position:fixed;top:0;left:0;bottom:0;width:min(330px,88vw);z-index:95;box-shadow:8px 0 28px rgba(25,58,95,.2);transform:translateX(-105%);transition:transform .2s ease}
+  .sidebar.open{transform:none}
+  .sidebar .drawer-close{display:block}
+  .main{padding:16px 14px 110px}
+  .toolbar{padding:8px 10px}
+  /* filtr účinnosti na jeden řádek, posouvá se do strany – text zákona ať má co nejvíc místa */
+  .ucfil{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+  #ucVolby{display:inline-flex;gap:12px}
+  .article{font-size:17px}
+  .doc-body .uc{padding-left:9px;margin-left:-12px}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><strong>Stavební zákon 2026</strong><nav class="menu" aria-label="Stránky webu"><a href="index.html#zdroje">Zdroje</a><a href="zneni.html" aria-current="page">Znění zákona</a><a href="index.html#osa">Průběh procesu</a><a href="roadmap.html">Příprava úřadu</a><a href="index.html#ai">Zeptat se AI</a><a class="gh" href="https://github.com/taiemnik/stavebnizakon">GitHub ↗</a></nav></header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Dokumenty">
+    <div class="pane-head"><h2>Dokumenty</h2><button type="button" class="drawer-close" data-zavri aria-label="Zavřít">×</button></div>
+    <nav id="docs"></nav>
+    <p class="side-note">Pracovní pomůcka pro čtení a hledání, ne úřední text. Závazné je znění ve Sbírce zákonů (<a href="https://e-sbirka.gov.cz/sb/2026/215">215/2026 Sb.</a>); u konkrétní stavby se obraťte na stavební úřad.</p>
+  </aside>
+  <div class="center">
+    <div class="toolbar" role="search">
+      <input id="q" type="search" placeholder="Hledat v textu… ( / )" aria-label="Hledat v textu (bez ohledu na diakritiku)" autocomplete="off" disabled>
+      <span class="meta" id="qMeta" aria-live="polite"></span>
+      <button type="button" id="qPrev" title="Předchozí výskyt (Shift+Enter)" aria-label="Předchozí výskyt" disabled>↑</button>
+      <button type="button" id="qNext" title="Další výskyt (Enter)" aria-label="Další výskyt" disabled>↓</button>
+      <input id="par" type="search" placeholder="§ nebo Čl." aria-label="Skočit na paragraf nebo článek" autocomplete="off" disabled>
+      <button type="button" id="parGo" disabled>Jít</button>
+      <label class="chk" title="Zobrazí jen text po novele"><input type="checkbox" id="hideDel"> skrýt zrušený text</label>
+    </div>
+    <div class="toolbar ucfil" id="ucFil" hidden>
+      <b>Účinnost</b>
+      <span id="ucVolby"></span>
+      <label class="chk sep" title="Zobrazit i text, kterého se novela nedotýká"><input type="checkbox" id="nedotcene" checked> i nezměněný text</label>
+      <span class="meta" id="ucMeta"></span>
+    </div>
+    <main class="main" id="main">
+      <div class="note" id="note" hidden></div>
+      <article class="article" id="view"><p class="empty">Načítám…</p></article>
+    </main>
+  </div>
+  <aside class="toc-pane" id="tocPane" aria-label="Osnova">
+    <div class="pane-head"><h2>Osnova</h2><button type="button" class="drawer-close" data-zavri aria-label="Zavřít">×</button></div>
+    <nav id="toc"><p class="toc-empty">Osnova se objeví po načtení.</p></nav>
+  </aside>
+</div>
+<button type="button" class="scrim" id="scrim" aria-label="Zavřít panel" data-zavri></button>
+<div class="fab-row"><button type="button" id="fabDocs">Dokumenty</button><button type="button" id="fabToc">Osnova</button></div>
+
+<script type="application/json" id="data">{"dokumenty":[{"id":"sz","soubor":"zdroje/mmr/uplne-zneni-stavebniho-zakona.md","ucinnost":true,"nazev":"Stavební zákon po novele","popis":"úplné znění MMR, změny vyznačené, účinnost","pozn":"Pracovní text MMR bez legislativní a jazykové korektury; úředním textem je zákon č. 215/2026 Sb. Nový text je zeleně, zrušený přeškrtnutě. Účinnost je vyznačená po paragrafech podle Čl. LXXXV; kde se v jednom paragrafu liší po bodech novely, rozhoduje číslo bodu v Čl. LXXXV."},{"id":"zz","soubor":"zdroje/mmr/zmenovy-zakon-platna-zneni.md","nazev":"Další dotčené zákony","popis":"platná znění 54 zákonů se změnami (MMR)","pozn":"Pracovní text MMR bez legislativní a jazykové korektury; úředním textem je zákon č. 215/2026 Sb. Nový text je zeleně, zrušený přeškrtnutě. Účinnost u dalších zákonů tu vyznačená není – určuje ji Čl. LXXXV podle článků a bodů novely (obecně 1. 1. 2027)."},{"id":"pu","soubor":"zdroje/mmr/prechodna-ustanoveni.md","nazev":"Přechodná ustanovení","popis":"Čl. II novely (MMR)","pozn":"Pracovní text MMR. Čl. II je součástí novely, ne stavebního zákona; účinný od 1. 12. 2026."},{"id":"sb","soubor":"zdroje/sbirka/215-2026-Sb.md","radky":true,"nazev":"Zákon č. 215/2026 Sb.","popis":"úřední text novely ze Sbírky, novelizační body","pozn":"Úřední text novely, jak vyšel ve Sbírce zákonů 18. 11. 2026 – automatický převod PDF do textu, při citaci ověřte v originálu. Účinnost: Čl. LXXXV na konci."},{"id":"dnes","soubor":"zdroje/esbirka/stavebni-zakon-pred-novelou-2026-06-11.md","nazev":"Stavební zákon dnes","popis":"platné znění před novelou (e-Sbírka 11. 6. 2026)","pozn":"Znění zákona č. 283/2021 Sb. před novelou, převzaté z e-Sbírky k 11. 6. 2026. Aktuální úřední znění je vždy na e-Sbírce."},{"id":"dz","soubor":"zdroje/mmr/oduvodneni-kpn.md","nazev":"Odůvodnění","popis":"komplexního pozměňovacího návrhu, tisk 67/11 (MMR)","pozn":"Odůvodnění textu, který byl nakonec schválen – obecná část a zvláštní část po ustanoveních („K § 43 odst. 2“). Pracovní text MMR."}],"ucinnost":{"B":{"datum":"1. 12. 2026","iso":"2026-12-01","popis":"Čl. LXXXV písm. a): první den měsíce po vyhlášení (vyhlášeno 18. 11. 2026)"},"A":{"datum":"1. 1. 2027","iso":"2027-01-01","popis":"Čl. LXXXV: obecná účinnost zákona"},"C":{"datum":"1. 1. 2028","iso":"2028-01-01","popis":"Čl. LXXXV písm. b)"}},"ustanoveni":{"§ 1":{"uc":"A","druh":"změněn","body":3},"§ 1a":{"uc":"A","druh":"nový","body":1},"§ 1b":{"uc":"A","druh":"nový","body":1},"§ 2":{"uc":"A","druh":"změněn","body":3},"§ 3":{"uc":"A","druh":"změněn","body":1},"§ 4":{"uc":"A","druh":"změněn","body":1},"§ 5":{"uc":"AB","druh":"změněn","body":3},"§ 6":{"uc":"A","druh":"změněn","body":1},"§ 10":{"uc":"A","druh":"změněn","body":1},"§ 11":{"uc":"A","druh":"změněn","body":1},"§ 12":{"uc":"A","druh":"změněn","body":14},"§ 13":{"uc":"A","druh":"změněn","body":6},"§ 15":{"uc":"A","druh":"změněn","body":1},"§ 16":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 17":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 17a":{"uc":"A","druh":"nový","body":1},"§ 17b":{"uc":"A","druh":"nový","body":1},"§ 18":{"uc":"A","druh":"změněn","body":3},"§ 19":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 20":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 21":{"uc":"A","druh":"změněn","body":10},"§ 22":{"uc":"A","druh":"změněn","body":3},"§ 23":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 24":{"uc":"A","druh":"změněn","body":7},"§ 25":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 26":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 27":{"uc":"A","druh":"změněn","body":9},"§ 28":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 29":{"uc":"A","druh":"zrušen","body":1},"§ 30":{"uc":"A","druh":"zrušen","body":1},"§ 30a":{"uc":"A","druh":"zrušen","body":1},"§ 31":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 32":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 32a":{"uc":"A","druh":"zrušen","body":1},"§ 32b":{"uc":"A","druh":"zrušen","body":1},"§ 33":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 34":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 34a":{"uc":"A","druh":"zrušen","body":1},"§ 35":{"uc":"A","druh":"změněn","body":1},"§ 36":{"uc":"C","druh":"změněn","body":3},"§ 37":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 38":{"uc":"A","druh":"změněn","body":1},"§ 39":{"uc":"A","druh":"změněn","body":9},"§ 39a":{"uc":"A","druh":"nový","body":1},"§ 41":{"uc":"A","druh":"změněn","body":2},"§ 42":{"uc":"A","druh":"změněn","body":4},"§ 43":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 44":{"uc":"A","druh":"zrušen","body":1},"§ 45":{"uc":"A","druh":"zrušen","body":1},"§ 46":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 47":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 48":{"uc":"A","druh":"zrušen","body":1},"§ 49":{"uc":"A","druh":"změněn","body":4},"§ 50":{"uc":"A","druh":"změněn","body":5},"§ 51":{"uc":"A","druh":"změněn","body":2},"§ 52":{"uc":"A","druh":"změněn","body":3},"§ 53":{"uc":"A","druh":"změněn","body":6},"§ 54":{"uc":"A","druh":"změněn","body":4},"§ 55":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 56":{"uc":"A","druh":"změněn","body":1},"§ 57":{"uc":"A","druh":"změněn","body":2},"§ 59":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 61":{"uc":"A","druh":"změněn","body":1},"§ 62":{"uc":"A","druh":"změněn","body":3},"§ 63":{"uc":"A","druh":"změněn","body":3},"§ 64":{"uc":"A","druh":"změněn","body":1},"§ 65":{"uc":"A","druh":"změněn","body":4},"§ 66":{"uc":"A","druh":"zrušen","body":1},"§ 68":{"uc":"A","druh":"změněn","body":2},"§ 69":{"uc":"A","druh":"změněn","body":1},"§ 70":{"uc":"A","druh":"změněn","body":2},"§ 71":{"uc":"A","druh":"změněn","body":3},"§ 71a":{"uc":"A","druh":"změněn","body":4},"§ 71b":{"uc":"A","druh":"změněn","body":2},"§ 71c":{"uc":"A","druh":"změněn","body":4},"§ 71d":{"uc":"A","druh":"změněn","body":6},"§ 71e":{"uc":"A","druh":"změněn","body":2},"§ 72":{"uc":"A","druh":"změněn","body":2},"§ 73":{"uc":"A","druh":"změněn","body":3},"§ 74":{"uc":"A","druh":"změněn","body":2},"§ 76":{"uc":"A","druh":"změněn","body":2},"§ 77":{"uc":"A","druh":"změněn","body":1},"§ 79":{"uc":"A","druh":"změněn","body":1},"§ 80":{"uc":"A","druh":"změněn","body":5},"§ 81":{"uc":"A","druh":"změněn","body":2},"§ 82":{"uc":"A","druh":"změněn","body":2},"§ 83":{"uc":"A","druh":"změněn","body":1},"§ 85":{"uc":"A","druh":"změněn","body":5},"§ 86":{"uc":"A","druh":"změněn","body":2},"§ 87":{"uc":"A","druh":"změněn","body":5},"§ 88":{"uc":"A","druh":"změněn","body":6},"§ 89":{"uc":"A","druh":"změněn","body":2},"§ 90":{"uc":"A","druh":"změněn","body":2},"§ 91":{"uc":"A","druh":"zrušen","body":1},"§ 92":{"uc":"A","druh":"změněn","body":2},"§ 93":{"uc":"A","druh":"změněn","body":5},"§ 94":{"uc":"A","druh":"zrušen","body":1},"§ 95":{"uc":"A","druh":"změněn","body":1},"§ 96":{"uc":"A","druh":"změněn","body":5},"§ 97":{"uc":"A","druh":"změněn","body":1},"§ 98":{"uc":"A","druh":"změněn","body":2},"§ 99":{"uc":"A","druh":"zrušen","body":1},"§ 100":{"uc":"A","druh":"změněn","body":1},"§ 101":{"uc":"A","druh":"změněn","body":2},"§ 102":{"uc":"A","druh":"změněn","body":2},"§ 103":{"uc":"A","druh":"změněn","body":3},"§ 104":{"uc":"A","druh":"změněn","body":4},"§ 105":{"uc":"A","druh":"změněn","body":3},"§ 106":{"uc":"A","druh":"zrušen","body":1},"§ 107":{"uc":"A","druh":"zrušen","body":1},"§ 108":{"uc":"A","druh":"změněn","body":4},"§ 109":{"uc":"A","druh":"změněn","body":9},"§ 110":{"uc":"A","druh":"změněn","body":3},"§ 111":{"uc":"A","druh":"změněn","body":7},"§ 111a":{"uc":"A","druh":"nový","body":1},"§ 112":{"uc":"A","druh":"změněn","body":1},"§ 113":{"uc":"A","druh":"změněn","body":2},"§ 114":{"uc":"A","druh":"změněn","body":7},"§ 115a":{"uc":"A","druh":"nový","body":1},"§ 116":{"uc":"A","druh":"změněn","body":9},"§ 117":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 118":{"uc":"A","druh":"změněn","body":3},"§ 119":{"uc":"A","druh":"změněn","body":3},"§ 120":{"uc":"A","druh":"změněn","body":4},"§ 121":{"uc":"A","druh":"změněn","body":2},"§ 122":{"uc":"A","druh":"změněn","body":4},"§ 123":{"uc":"A","druh":"změněn","body":2},"§ 125":{"uc":"A","druh":"změněn","body":1},"§ 128":{"uc":"A","druh":"změněn","body":6},"§ 129":{"uc":"A","druh":"změněn","body":1},"§ 130":{"uc":"A","druh":"změněn","body":3},"§ 131":{"uc":"A","druh":"změněn","body":2},"§ 132":{"uc":"A","druh":"změněn","body":4},"§ 133":{"uc":"A","druh":"změněn","body":2},"§ 135":{"uc":"A","druh":"změněn","body":1},"§ 136a":{"uc":"A","druh":"zrušen","body":1},"§ 137":{"uc":"A","druh":"změněn","body":4},"§ 138":{"uc":"A","druh":"změněn","body":2},"§ 139":{"uc":"A","druh":"změněn","body":1},"§ 140":{"uc":"A","druh":"změněn","body":4},"§ 141":{"uc":"A","druh":"změněn","body":3},"§ 142":{"uc":"A","druh":"změněn","body":1},"§ 143":{"uc":"A","druh":"změněn","body":2},"§ 144":{"uc":"A","druh":"změněn","body":1},"§ 144a":{"uc":"A","druh":"změněn","body":4},"§ 144b":{"uc":"A","druh":"nový","body":1},"§ 144c":{"uc":"A","druh":"nový","body":1},"§ 144d":{"uc":"A","druh":"nový","body":1},"§ 148":{"uc":"A","druh":"změněn","body":5},"§ 149":{"uc":"A","druh":"změněn","body":1},"§ 150":{"uc":"A","druh":"změněn","body":1},"§ 152":{"uc":"A","druh":"změněn","body":2},"§ 152a":{"uc":"A","druh":"nový","body":1},"§ 154":{"uc":"A","druh":"změněn","body":1},"§ 156":{"uc":"A","druh":"změněn","body":2},"§ 157":{"uc":"A","druh":"změněn","body":3},"§ 158":{"uc":"A","druh":"změněn","body":2},"§ 159":{"uc":"A","druh":"změněn","body":4},"§ 160":{"uc":"A","druh":"změněn","body":3},"§ 161":{"uc":"A","druh":"změněn","body":2},"§ 162":{"uc":"A","druh":"změněn","body":1},"§ 163":{"uc":"A","druh":"změněn","body":1},"§ 164":{"uc":"A","druh":"změněn","body":1},"§ 165":{"uc":"A","druh":"změněn","body":2},"§ 166":{"uc":"A","druh":"změněn","body":1},"§ 167":{"uc":"A","druh":"změněn","body":3},"§ 170":{"uc":"A","druh":"změněn","body":4},"§ 171":{"uc":"A","druh":"změněn","body":1},"§ 172":{"uc":"A","druh":"změněn","body":3},"§ 173":{"uc":"A","druh":"změněn","body":1},"§ 174":{"uc":"A","druh":"změněn","body":9},"§ 175":{"uc":"A","druh":"změněn","body":1},"§ 176":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 177":{"uc":"A","druh":"změněn","body":1},"§ 178":{"uc":"A","druh":"změněn","body":4},"§ 179":{"uc":"AB","druh":"změněn","body":2},"§ 179a":{"uc":"B","druh":"nové znění celého paragrafu","body":1},"§ 180":{"uc":"A","druh":"změněn","body":1},"§ 181":{"uc":"A","druh":"změněn","body":3},"§ 182":{"uc":"B","druh":"změněn","body":1},"§ 183":{"uc":"B","druh":"změněn","body":1},"§ 184":{"uc":"AB","druh":"změněn","body":6},"§ 185":{"uc":"A","druh":"změněn","body":3},"§ 186":{"uc":"A","druh":"změněn","body":1},"§ 187":{"uc":"B","druh":"změněn","body":5},"§ 188":{"uc":"B","druh":"změněn","body":4},"§ 189":{"uc":"B","druh":"změněn","body":2},"§ 190":{"uc":"A","druh":"změněn","body":5},"§ 190a":{"uc":"B","druh":"nový","body":1},"§ 191a":{"uc":"A","druh":"nový","body":1},"§ 193":{"uc":"AB","druh":"změněn","body":7},"§ 194":{"uc":"B","druh":"nový","body":1},"§ 194a":{"uc":"B","druh":"nový","body":1},"§ 195":{"uc":"A","druh":"změněn","body":1},"§ 195a":{"uc":"A","druh":"nový","body":1},"§ 195b":{"uc":"A","druh":"nový","body":1},"§ 196":{"uc":"A","druh":"změněn","body":2},"§ 197":{"uc":"A","druh":"změněn","body":4},"§ 198":{"uc":"B","druh":"změněn","body":4},"§ 200":{"uc":"A","druh":"změněn","body":3},"§ 200a":{"uc":"A","druh":"nový","body":1},"§ 201":{"uc":"B","druh":"zrušen","body":1},"§ 202":{"uc":"B","druh":"zrušen","body":1},"§ 211":{"uc":"B","druh":"změněn","body":5},"§ 212":{"uc":"B","druh":"změněn","body":3},"§ 212a":{"uc":"A","druh":"nový","body":1},"§ 214":{"uc":"B","druh":"zrušen","body":1},"§ 215":{"uc":"B","druh":"změněn","body":1},"§ 216":{"uc":"A","druh":"zrušen","body":1},"§ 217":{"uc":"A","druh":"zrušen","body":1},"§ 219":{"uc":"A","druh":"změněn","body":3},"§ 220":{"uc":"A","druh":"změněn","body":2},"§ 221":{"uc":"A","druh":"změněn","body":2},"§ 223":{"uc":"A","druh":"změněn","body":1},"§ 224":{"uc":"AB","druh":"změněn","body":5},"§ 225":{"uc":"A","druh":"změněn","body":2},"§ 226":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 229":{"uc":"A","druh":"změněn","body":1},"§ 230":{"uc":"B","druh":"změněn","body":5},"§ 232":{"uc":"B","druh":"změněn","body":1},"§ 233":{"uc":"B","druh":"změněn","body":3},"§ 234":{"uc":"B","druh":"změněn","body":3},"§ 235":{"uc":"B","druh":"změněn","body":4},"§ 236":{"uc":"B","druh":"změněn","body":4},"§ 237":{"uc":"B","druh":"změněn","body":2},"§ 238":{"uc":"B","druh":"změněn","body":5},"§ 239":{"uc":"B","druh":"změněn","body":2},"§ 240":{"uc":"B","druh":"změněn","body":1},"§ 241":{"uc":"B","druh":"změněn","body":1},"§ 242":{"uc":"B","druh":"změněn","body":1},"§ 243":{"uc":"B","druh":"zrušen","body":1},"§ 244":{"uc":"B","druh":"zrušen","body":1},"§ 245":{"uc":"B","druh":"změněn","body":3},"§ 246":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 247":{"uc":"A","druh":"změněn","body":3},"§ 248":{"uc":"A","druh":"změněn","body":2},"§ 249":{"uc":"A","druh":"změněn","body":2},"§ 250":{"uc":"A","druh":"změněn","body":5},"§ 252":{"uc":"A","druh":"změněn","body":2},"§ 254":{"uc":"A","druh":"změněn","body":3},"§ 255":{"uc":"A","druh":"změněn","body":3},"§ 256":{"uc":"A","druh":"změněn","body":1},"§ 258":{"uc":"A","druh":"změněn","body":1},"§ 259":{"uc":"A","druh":"změněn","body":1},"§ 260":{"uc":"A","druh":"zrušen","body":1},"§ 261":{"uc":"A","druh":"změněn","body":1},"§ 262":{"uc":"A","druh":"zrušen","body":1},"§ 264":{"uc":"B","druh":"změněn","body":2},"§ 266":{"uc":"A","druh":"změněn","body":1},"§ 267":{"uc":"A","druh":"změněn","body":3},"§ 268":{"uc":"A","druh":"změněn","body":2},"§ 269":{"uc":"A","druh":"změněn","body":4},"§ 270":{"uc":"","druh":"změněn","body":0},"§ 271":{"uc":"A","druh":"změněn","body":2},"§ 272":{"uc":"A","druh":"změněn","body":2},"§ 273":{"uc":"A","druh":"změněn","body":1},"§ 274":{"uc":"A","druh":"změněn","body":1},"§ 275":{"uc":"A","druh":"změněn","body":2},"§ 276":{"uc":"B","druh":"změněn","body":1},"§ 277":{"uc":"AB","druh":"změněn","body":3},"§ 279":{"uc":"A","druh":"změněn","body":2},"§ 280":{"uc":"A","druh":"změněn","body":1},"§ 281":{"uc":"A","druh":"změněn","body":3},"§ 282":{"uc":"A","druh":"změněn","body":1},"§ 283":{"uc":"B","druh":"změněn","body":1},"§ 284":{"uc":"B","druh":"změněn","body":1},"§ 285":{"uc":"A","druh":"změněn","body":1},"§ 286":{"uc":"A","druh":"změněn","body":2},"§ 287":{"uc":"A","druh":"změněn","body":3},"§ 288":{"uc":"A","druh":"změněn","body":2},"§ 289":{"uc":"A","druh":"změněn","body":1},"§ 295":{"uc":"A","druh":"změněn","body":1},"§ 297":{"uc":"A","druh":"změněn","body":1},"§ 298":{"uc":"A","druh":"nové znění celého paragrafu","body":1},"§ 299":{"uc":"A","druh":"změněn","body":1},"§ 300":{"uc":"A","druh":"změněn","body":1},"§ 301":{"uc":"A","druh":"změněn","body":5},"§ 302":{"uc":"A","druh":"změněn","body":4},"§ 303":{"uc":"A","druh":"změněn","body":1},"§ 304":{"uc":"A","druh":"změněn","body":2},"§ 306":{"uc":"B","druh":"změněn","body":1},"§ 307":{"uc":"B","druh":"změněn","body":3},"§ 308":{"uc":"B","druh":"nové znění celého paragrafu","body":1},"§ 308a":{"uc":"B","druh":"nový","body":1},"§ 309":{"uc":"B","druh":"nové znění celého paragrafu","body":1},"§ 310":{"uc":"AB","druh":"změněn","body":2},"§ 311":{"uc":"AB","druh":"změněn","body":4},"§ 313":{"uc":"","druh":"změněn","body":0},"§ 316":{"uc":"A","druh":"změněn","body":1},"§ 322":{"uc":"A","druh":"změněn","body":1},"§ 323":{"uc":"","druh":"změněn","body":0},"§ 324":{"uc":"A","druh":"změněn","body":1},"§ 330":{"uc":"A","druh":"změněn","body":2},"§ 333":{"uc":"A","druh":"změněn","body":2},"§ 334b":{"uc":"A","druh":"změněn","body":10},"Příloha č. 1":{"uc":"B","druh":"příloha","body":0},"Příloha č. 2":{"uc":"B","druh":"příloha","body":0},"Příloha č. 3":{"uc":"A","druh":"příloha","body":2},"Příloha č. 5":{"uc":"A","druh":"příloha","body":0},"Příloha č. 6":{"uc":"A","druh":"příloha","body":0},"Příloha č. 7":{"uc":"A","druh":"příloha","body":0},"Příloha č. 8":{"uc":"A","druh":"příloha","body":0},"Příloha č. 9":{"uc":"A","druh":"příloha","body":0}},"repo":"https://github.com/taiemnik/stavebnizakon"}</script>
+<script>
+"use strict";
+// Data z buildu: dokumenty (soubory .md na webu), kódy účinnosti a účinnost ustanovení stavebního
+// zákona z rejstříku změn ({"§ 5": {uc: "AB", druh, body}}). Text zákona se načítá z .md za běhu.
+const DATA = JSON.parse(document.getElementById("data").textContent);
+const DOCS = DATA.dokumenty, UC = DATA.ucinnost, UST = DATA.ustanoveni;
+const PORADI = ["B", "A", "C", "N"];                 // chronologicky; N = bez určení
+const UC_N = {datum: "bez určení", popis: "bez čísel bodů novely – viz Čl. LXXXV"};
+const MAX_ZASAHU = 3000;
+const $ = id => document.getElementById(id);
+const view = $("view");
+const cache = {};
+let doc = null, hits = [], hitIdx = -1, tocObs = null;
+
+const ucInfo = k => UC[k] || UC_N;
+const kody = s => (s || "N").split("").sort((a, b) => PORADI.indexOf(a) - PORADI.indexOf(b));
+const escHtml = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+// ---------------------------------------------------------------- panely (mobil, tablet)
+function zavri(){
+  $("sidebar").classList.remove("open"); $("tocPane").classList.remove("open"); $("scrim").classList.remove("on");
+}
+function otevri(id){ zavri(); $(id).classList.add("open"); $("scrim").classList.add("on"); }
+
+// ---------------------------------------------------------------- seznam dokumentů
+function vykresliDokumenty(){
+  $("docs").innerHTML = "";
+  DOCS.forEach(d => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "doc-btn";
+    if(doc && doc.id === d.id) b.setAttribute("aria-current", "page");
+    b.innerHTML = escHtml(d.nazev) + "<small>" + escHtml(d.popis) + "</small>";
+    b.onclick = () => { location.hash = d.id; zavri(); };
+    $("docs").appendChild(b);
+  });
+}
+
+// ---------------------------------------------------------------- převod Markdownu
+// Soubor .md má hlavičku (název, vydavatel, originál) oddělenou řádkem „---“.
+function rozdel(md){
+  const m = md.match(/^([\s\S]*?)\n---[ \t]*\n([\s\S]*)$/);
+  return m ? [m[1], m[2]] : ["", md];
+}
+function pripravText(md, d){
+  if(d.radky){
+    // Text ze Sbírky (převod PDF): části a články jako nadpisy, ať jde osnova i skok na „Čl. LXXXV“.
+    md = md.replace(/^(ČÁST [A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ ]+|Čl\. [IVXLC]+[a-z]?)[ \t]*$/gm, "\n### $1\n");
+    return md;
+  }
+  // Značky změn převodu MMR („předpisů**, s výjimkou…**“) Markdown neuzná, když tučný nebo škrtnutý
+  // úsek začíná interpunkcí hned za slovem – zobrazily by se doslovné hvězdičky. Spárované značky na
+  // řádku proto rovnou na HTML; řádek s lichým počtem značek zůstane, jak je.
+  md = md.split("\n").map(r => {
+    for(const [z, tag] of [["**", "strong"], ["~~", "del"]]){
+      const n = r.split(z).length - 1;
+      if(n && n % 2 === 0){
+        const re = new RegExp(escRe(z) + "([\\s\\S]+?)" + escRe(z), "g");
+        r = r.replace(re, "<" + tag + ">$1</" + tag + ">");
+      }
+    }
+    return r;
+  }).join("\n");
+  // Odkaz na poznámku pod čarou („lidí68),“) jako horní index.
+  return md.replace(/([A-Za-zÁČĎÉĚÍŇÓŘŠŤÚŮÝŽáčďéěíňóřšťúůýž])(\d{1,3}[a-z]?\))/g, '$1<sup class="fn">$2</sup>');
+}
+function jeZmena(el){
+  return !el.classList.contains("mezititulek") && !!el.querySelector("del,s,strong");
+}
+function oznacBloky(body){
+  for(const el of body.children){
+    const t = el.textContent.trim();
+    // tučný mezititulek: celý odstavec tučně, krátký, nezačíná „(1)“, číslem ani „a)“
+    if(el.tagName === "P" && el.children.length === 1 && el.firstElementChild.tagName === "STRONG"
+       && el.firstElementChild.textContent.trim() === t && t.length <= 120 && !/^(\(|\d|[a-z]{1,2}\))/.test(t)){
+      el.classList.add("mezititulek");
+    }
+    // blok celý přeškrtnutý – při „skrýt zrušený text“ zmizí i s okrajem
+    if(el.querySelector("del,s")){
+      const kopie = el.cloneNode(true);
+      kopie.querySelectorAll("del,s").forEach(x => x.remove());
+      if(!kopie.textContent.trim()) el.classList.add("jen-del");
+    }
+  }
+}
+
+// ---------------------------------------------------------------- účinnost (jen stavební zákon)
+// Ustanovení = nadpis „§ N“ (h4) nebo „Příloha č. N“ (h3); části, hlavy a díly ustanovení ukončí.
+// Změněný blok (škrt, nový text) dostane účinnost svého ustanovení z rejstříku.
+function oznacUcinnost(body){
+  let klic = null;
+  for(const el of body.children){
+    if(/^H[1-6]$/.test(el.tagName)){
+      const t = el.textContent.replace(/\s+/g, " ").trim();
+      const m = t.match(/^§\s*(\d+[a-z]*)/), p = t.match(/^(Příloha č\. \d+)/);
+      klic = (el.tagName === "H4" && m) ? "§ " + m[1] : (el.tagName === "H3" && p) ? p[1] : null;
+      if(!klic) continue;
+      el.dataset.klic = klic;
+      const u = UST[klic];
+      if(!u) continue;
+      nastavUc(el, u.uc, klic, u);
+      el.insertAdjacentHTML("beforeend", kody(u.uc).map(k =>
+        '<span class="badge b-' + k + '">' + escHtml(ucInfo(k).datum) + "</span>").join(""));
+      continue;
+    }
+    if(!jeZmena(el)) continue;
+    const u = klic ? UST[klic] : null;
+    nastavUc(el, u ? u.uc : "", klic, u);
+  }
+}
+function nastavUc(el, uc, klic, u){
+  const k = kody(uc);
+  el.dataset.uc = k.join("");
+  el.classList.add("uc", "uc-" + k[0]);
+  if(k.length > 1) el.classList.add("uc-mix");
+  const zaklad = (klic || "Text") + (u ? " – " + u.druh + (u.body ? ", bodů novely: " + u.body : "") : "");
+  el.title = zaklad + "\nÚčinnost: " + k.map(x => ucInfo(x).datum + " (" + ucInfo(x).popis + ")").join("; ")
+    + (k.length > 1 ? "\nRůzné body paragrafu mají různou účinnost – rozhoduje Čl. LXXXV." : "");
+}
+function vykresliVolbyUc(){
+  const dnes = new Date().toISOString().slice(0, 10);
+  const pocty = {};
+  Object.values(UST).forEach(u => kody(u.uc).forEach(k => { pocty[k] = (pocty[k] || 0) + 1; }));
+  $("ucVolby").innerHTML = PORADI.filter(k => pocty[k]).map(k => {
+    const i = ucInfo(k), plati = i.iso && i.iso <= dnes;
+    return '<label class="chk" title="' + escHtml(i.popis) + '"><input type="checkbox" data-uc="' + k + '" checked>'
+      + '<i class="sw" style="background:var(--uc-' + k + ')"></i>' + escHtml(i.datum)
+      + (plati ? ' <span class="plati">platí</span>' : "") + "</label>";
+  }).join(" ");
+  $("ucVolby").querySelectorAll("input").forEach(ch => ch.addEventListener("change", filtruj));
+}
+function souhrnUc(){
+  const n = Object.keys(UST).length, pocty = {};
+  Object.values(UST).forEach(u => kody(u.uc).forEach(k => { pocty[k] = (pocty[k] || 0) + 1; }));
+  const smis = Object.values(UST).filter(u => (u.uc || "").length > 1).length;
+  return "Novela mění " + n + " paragrafů a příloh: " + PORADI.filter(k => pocty[k]).map(k =>
+    (k === "N" ? "bez určení " : "od " + ucInfo(k).datum + " ") + pocty[k]).join(", ")
+    + (smis ? " (" + smis + " s více daty)" : "") + ". ";
+}
+
+// Úroveň v členění zákona. Markdown má hlavu i paragraf jako „####“ a díl jako „#####“, skutečné
+// pořadí je ale část > hlava > díl > oddíl > paragraf.
+function uroven(el){
+  const t = el.textContent.trim();
+  switch(el.tagName){
+    case "H1": return 0;
+    case "H2": return 1;
+    case "H3": return 2;
+    case "H4": return /^HLAVA/i.test(t) ? 3 : 6;
+    case "H5": return /^Díl/i.test(t) ? 4 : /^Oddíl/i.test(t) ? 5 : 6;
+    default: return 7;
+  }
+}
+
+// Filtr: blok s účinností je vidět, když je zaškrtnuté některé jeho datum; nezměněný text podle
+// volby „i nezměněný text“. Nadpis zůstane, jen když je pod ním něco vidět (průchod odzadu).
+function filtruj(){
+  if(!doc || !doc.ucinnost) return;
+  const body = view.querySelector(".doc-body");
+  const zap = new Set([...document.querySelectorAll("#ucVolby input:checked")].map(x => x.dataset.uc));
+  const nedotcene = $("nedotcene").checked;
+  const deti = [...body.children];
+  let celkem = 0, videt = 0;
+  const vidim = el => {
+    if(el.dataset.uc && (jeZmena(el) || !/^H/.test(el.tagName))){
+      celkem++;
+      const ok = el.dataset.uc.split("").some(k => zap.has(k));
+      if(ok) videt++;
+      return ok;
+    }
+    return nedotcene;
+  };
+  const stav = deti.map(el => /^H[1-6]$/.test(el.tagName) ? null : vidim(el));
+  const nadpisZmena = deti.map(el => /^H[1-6]$/.test(el.tagName) && !!el.dataset.uc && jeZmena(el) && vidim(el));
+  // pending[r] = pod posledním nadpisem úrovně r (do dalšího nadpisu stejné nebo vyšší úrovně) je něco vidět
+  const pending = new Array(8).fill(false);
+  for(let i = deti.length - 1; i >= 0; i--){
+    const el = deti[i];
+    if(stav[i] === null){
+      const r = uroven(el);
+      const ok = nedotcene || pending[r] || nadpisZmena[i];
+      el.classList.toggle("uc-skryt", !ok);
+      if(nadpisZmena[i]) for(let k = 0; k < r; k++) pending[k] = true;
+      for(let k = r; k < pending.length; k++) pending[k] = false;
+    } else {
+      el.classList.toggle("uc-skryt", !stav[i]);
+      if(stav[i]) pending.fill(true);
+    }
+  }
+  $("ucMeta").textContent = videt === celkem ? celkem + " změněných míst" : "vidíte " + videt + " z " + celkem + " změněných míst";
+  if($("q").value.trim().length >= 2) hledej();
+}
+
+// ---------------------------------------------------------------- hledání se zvýrazněním
+// Bez ohledu na velikost písmen a diakritiku („stavebni urad“ najde „stavební úřad“). Převod drží
+// stejnou délku textu, takže pozice nálezu sedí na původní text.
+const FOLD = {};
+function fold(s){
+  let o = "";
+  for(let i = 0; i < s.length; i++){
+    const c = s.charCodeAt(i);
+    if(c < 128){ o += (c >= 65 && c <= 90) ? String.fromCharCode(c + 32) : s[i]; continue; }
+    const ch = s[i];
+    let f = FOLD[ch];
+    if(f === undefined){
+      const d = ch.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+      f = FOLD[ch] = d.length === 1 ? d : ch;
+    }
+    o += f;
+  }
+  return o;
+}
+function zrusZvyrazneni(){
+  view.querySelectorAll("mark.hit").forEach(m => m.replaceWith(document.createTextNode(m.textContent)));
+  view.normalize();
+  hits = []; hitIdx = -1;
+  $("qMeta").textContent = "";
+}
+function hledej(){
+  zrusZvyrazneni();
+  const q = fold($("q").value.trim().replace(/\s+/g, " "));
+  if(q.length < 2){ $("qMeta").textContent = q ? "min. 2 znaky" : ""; return; }
+  const body = view.querySelector(".doc-body");
+  // štítky účinnosti u nadpisů nejsou text zákona – hledání je přeskočí
+  const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, {acceptNode: n =>
+    n.parentElement.closest(".badge") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT});
+  const uzly = [];
+  while(walker.nextNode()) uzly.push(walker.currentNode);
+  let pocet = 0, preteceni = false;
+  for(const node of uzly){
+    const text = node.nodeValue, f = fold(text.replace(/\s/g, " "));
+    let i = f.indexOf(q);
+    if(i < 0) continue;
+    const frag = document.createDocumentFragment();
+    let last = 0;
+    while(i >= 0){
+      if(pocet >= MAX_ZASAHU){ preteceni = true; break; }
+      if(i > last) frag.appendChild(document.createTextNode(text.slice(last, i)));
+      const m = document.createElement("mark");
+      m.className = "hit"; m.textContent = text.slice(i, i + q.length);
+      frag.appendChild(m);
+      pocet++;
+      last = i + q.length;
+      i = f.indexOf(q, last);
+    }
+    if(last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    node.parentNode.replaceChild(frag, node);
+    if(preteceni) break;
+  }
+  // jen viditelné výskyty (filtr účinnosti, skrytý zrušený text)
+  hits = [...body.querySelectorAll("mark.hit")].filter(m => m.offsetParent !== null);
+  if(!hits.length){ $("qMeta").textContent = "nic"; return; }
+  hitIdx = -1;
+  skok(1);
+  if(preteceni) $("qMeta").textContent += " (prvních " + MAX_ZASAHU + ")";
+}
+function skok(d){
+  if(!hits.length) return;
+  if(hitIdx >= 0) hits[hitIdx].classList.remove("on");
+  hitIdx = (hitIdx + d + hits.length) % hits.length;
+  const m = hits[hitIdx];
+  m.classList.add("on");
+  m.scrollIntoView({block: "center"});
+  $("qMeta").textContent = (hitIdx + 1) + " / " + hits.length;
+}
+
+// ---------------------------------------------------------------- skok na § nebo článek
+function najdiNadpis(raw){
+  raw = raw.trim().replace(/\s+/g, " ");
+  if(!raw) return null;
+  const body = view.querySelector(".doc-body");
+  const clanek = raw.match(/^čl\.?\s*(.+)$/i), priloha = raw.match(/^př[ií]loh\S*\s*(č\.)?\s*(\d+)/i);
+  const re = clanek ? new RegExp("^Čl\\.\\s*" + escRe(clanek[1]) + "(?![0-9A-Za-z])", "i")
+    : priloha ? new RegExp("^Příloha č\\.\\s*" + priloha[2] + "(?![0-9])", "i")
+    : new RegExp("^(K\\s+)?§\\s*" + escRe(raw.replace(/^§\s*/, "")) + "(?![0-9a-z])", "i");
+  const kandidati = [...body.querySelectorAll("h2,h3,h4,h5")].filter(h => re.test(h.textContent.trim()));
+  // zrušené znění („~~§ 26~~“) stojí před novým – přednost má nové
+  return kandidati.find(h => !h.classList.contains("jen-del")) || kandidati[0] || null;
+}
+function jdiNa(raw, tiche){
+  const h = najdiNadpis(raw);
+  if(!h){ if(!tiche) $("qMeta").textContent = "„" + raw.trim() + "“ nenalezeno"; return; }
+  if(h.offsetParent === null){
+    // skrytý filtrem: ukázat vše
+    document.querySelectorAll("#ucVolby input").forEach(x => { x.checked = true; });
+    $("nedotcene").checked = true;
+    $("hideDel").checked = false; view.classList.remove("hide-del");
+    filtruj();
+  }
+  h.scrollIntoView({block: "start"});
+  h.classList.add("flash");
+  setTimeout(() => h.classList.remove("flash"), 1400);
+  history.replaceState(null, "", "#" + doc.id + "/" + encodeURIComponent(raw.trim().replace(/^§\s*/, "")));
+}
+
+// ---------------------------------------------------------------- osnova
+function osnova(){
+  const body = view.querySelector(".doc-body"), toc = $("toc");
+  if(tocObs){ tocObs.disconnect(); tocObs = null; }
+  const nadpisy = [...body.querySelectorAll("h2,h3,h4" + (doc.id === "sz" ? "" : ",h5"))];
+  if(!nadpisy.length){ toc.innerHTML = '<p class="toc-empty">Tento text nemá nadpisy – použijte hledání.</p>'; return; }
+  toc.innerHTML = "";
+  const odkazy = new Map();
+  nadpisy.forEach((h, i) => {
+    if(!h.id) h.id = "h" + i;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "toc-link r" + uroven(h) + (h.classList.contains("jen-del") ? " del" : "");
+    const kopie = h.cloneNode(true);
+    kopie.querySelectorAll(".badge").forEach(x => x.remove());
+    let t = kopie.textContent.replace(/\s+/g, " ").trim();
+    if(t.length > 70) t = t.slice(0, 68) + "…";
+    b.textContent = t;
+    if(h.dataset.uc) kody(h.dataset.uc).forEach(k => {
+      const tecka = document.createElement("i");
+      tecka.style.background = "var(--uc-" + k + ")";
+      tecka.title = ucInfo(k).datum;
+      b.appendChild(tecka);
+    });
+    b.onclick = () => { h.scrollIntoView({block: "start"}); zavri(); };
+    toc.appendChild(b);
+    odkazy.set(h, b);
+  });
+  let aktivni = null;
+  tocObs = new IntersectionObserver(entries => {
+    const v = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+    if(!v.length) return;
+    const b = odkazy.get(v[0].target);
+    if(!b || b === aktivni) return;
+    if(aktivni) aktivni.classList.remove("on");
+    b.classList.add("on"); aktivni = b;
+    b.scrollIntoView({block: "nearest"});
+  }, {root: $("main"), rootMargin: "0px 0px -75% 0px"});
+  nadpisy.forEach(h => tocObs.observe(h));
+}
+
+// ---------------------------------------------------------------- načtení dokumentu
+function nastrojeZap(zap){
+  ["q", "qPrev", "qNext", "par", "parGo"].forEach(id => { $(id).disabled = !zap; });
+}
+async function otevri_dokument(id, kam){
+  const d = DOCS.find(x => x.id === id) || DOCS[0];
+  if(doc && doc.id === d.id){ if(kam) jdiNa(kam, true); return; }
+  doc = d;
+  vykresliDokumenty();
+  nastrojeZap(false);
+  zrusZvyrazneni();
+  view.innerHTML = '<p class="empty">Načítám ' + escHtml(d.nazev) + "…</p>";
+  $("toc").innerHTML = '<p class="toc-empty">Načítám…</p>';
+  document.title = d.nazev + " — znění s vyhledáváním";
+  let md = cache[d.soubor];
+  if(md === undefined){
+    try{
+      const r = await fetch(d.soubor);
+      if(!r.ok) throw new Error(r.status);
+      md = cache[d.soubor] = await r.text();
+    }catch(e){
+      view.innerHTML = '<p class="empty">Text se nepodařilo načíst (' + escHtml(e.message) + "). "
+        + 'Otevřete ho přímo: <a href="' + escHtml(DATA.repo + "/blob/main/" + d.soubor) + '">' + escHtml(d.soubor) + "</a>.</p>";
+      return;
+    }
+  }
+  if(doc !== d) return;                    // mezitím vybrán jiný dokument
+  const [hlava, telo] = rozdel(md);
+  view.innerHTML = '<div class="doc-head">' + marked.parse(hlava) + '</div><div class="doc-body">'
+    + marked.parse(pripravText(telo, d), {breaks: !!d.radky}) + "</div>";
+  const body = view.querySelector(".doc-body");
+  oznacBloky(body);
+  $("note").hidden = !d.pozn;
+  $("note").innerHTML = escHtml(d.pozn || "");
+  $("ucFil").hidden = !d.ucinnost;
+  if(d.ucinnost){
+    oznacUcinnost(body);
+    $("note").insertAdjacentHTML("beforeend", '<span class="souhrn">' + escHtml(souhrnUc())
+      + '<a href="' + escHtml(DATA.repo + "/blob/main/REJSTRIK-ZMEN.md") + '">Rejstřík změn</a></span>');
+    filtruj();
+  }
+  view.classList.toggle("hide-del", $("hideDel").checked);
+  osnova();
+  nastrojeZap(true);
+  $("main").scrollTop = 0;
+  if(kam) jdiNa(kam, true);
+  else if($("q").value.trim()) hledej();
+}
+function podleHashe(){
+  const [id, kam] = decodeURIComponent(location.hash.slice(1)).split("/");
+  otevri_dokument(id || DOCS[0].id, kam);
+}
+
+// ---------------------------------------------------------------- start
+if(typeof marked === "undefined"){
+  view.innerHTML = '<p class="empty">Nenačetla se knihovna pro zobrazení textu (cdn.jsdelivr.net). Texty jsou i přímo v '
+    + '<a href="' + escHtml(DATA.repo) + '">repozitáři na GitHubu</a>.</p>';
+} else {
+  marked.setOptions({gfm: true, breaks: false});
+  vykresliVolbyUc();
+  let t = null;
+  $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(hledej, 300); });
+  $("q").addEventListener("keydown", e => {
+    if(e.key === "Enter"){ e.preventDefault(); clearTimeout(t); if(!hits.length) hledej(); else skok(e.shiftKey ? -1 : 1); }
+    if(e.key === "Escape"){ $("q").value = ""; zrusZvyrazneni(); }
+  });
+  $("qPrev").onclick = () => skok(-1);
+  $("qNext").onclick = () => skok(1);
+  $("parGo").onclick = () => jdiNa($("par").value);
+  $("par").addEventListener("keydown", e => { if(e.key === "Enter"){ e.preventDefault(); jdiNa($("par").value); } });
+  $("hideDel").addEventListener("change", e => {
+    view.classList.toggle("hide-del", e.target.checked);
+    if($("q").value.trim().length >= 2) hledej();
+  });
+  $("nedotcene").addEventListener("change", filtruj);
+  $("fabDocs").onclick = () => $("sidebar").classList.contains("open") ? zavri() : otevri("sidebar");
+  $("fabToc").onclick = () => $("tocPane").classList.contains("open") ? zavri() : otevri("tocPane");
+  document.querySelectorAll("[data-zavri]").forEach(b => { b.onclick = zavri; });
+  document.addEventListener("keydown", e => {
+    if(e.key === "/" && !e.ctrlKey && !e.metaKey && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)){
+      e.preventDefault(); $("q").focus();
+    }
+    if(e.key === "Escape") zavri();
+  });
+  window.addEventListener("hashchange", podleHashe);
+  podleHashe();
+}
+</script>
+</body>
+</html>

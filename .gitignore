@@ -4,3 +4,5 @@ Thumbs.db
 *.gsheet
 .env*
 node_modules/
+.claude-flow/
+.swarm/
